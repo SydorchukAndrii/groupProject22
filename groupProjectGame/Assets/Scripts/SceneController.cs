@@ -103,6 +103,11 @@ public class SceneController : MonoBehaviour
             {
                 Debug.Log("Player has skipped cards exchanging !");
                 PlayerInfo.CanExchange = false;
+
+                // --- ДОДАЄМО ЦЕЙ РЯДОК, ЩОБ ПРИХОВАТИ МЕНЮ ---
+                if (Panel.activeSelf)
+                    Panel.SetActive(false);
+                // ---------------------------------------------
             }
         }
 
@@ -570,6 +575,13 @@ public class SceneController : MonoBehaviour
             // Initialize AI (first turn only)
             AIManager.AIInitialize();
             AIManager.AIExchangeCards();
+        }
+
+        // Показуємо гравцю його карти для заміни
+        if (PlayerInfo.CanExchange)
+        {
+            Panel.SetActive(true);
+            Panel.GetComponent<PanelManager>().ShowToExchange(PlayerInfo.HandList);
         }
 
         // Wait for all players to either redraw or skip

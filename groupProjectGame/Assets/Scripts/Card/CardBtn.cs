@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using static SceneController;
 
-public class CardBtn : MonoBehaviour, IPointerClickHandler
+public class CardBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, IPointerExitHandler
 {
     public GameObject CardPrefab;
     public int cardId;
@@ -96,6 +96,47 @@ public class CardBtn : MonoBehaviour, IPointerClickHandler
                 }
                 break;
 
+            // Заміна карт на початку гри (Мулліган)
+            case "exchange":
+                if ((lastClick + interval) > Time.time) // Перевірка на подвійний клік
+                {
+                    MainInfo info;
+                    if (isPlayerCard) info = controller.PlayerInfo;
+                    else info = controller.EnemyInfo;
+
+                    // Перевіряємо, чи гравець ще не використав свій ліміт у 2 карти
+                    if (info.CardsExchanged < 2)
+                    {
+                        Debug.Log("Замінюємо карту: " + cardId);
+                        GameObject PanelParent = transform.parent.parent.parent.gameObject;
+
+                        // Міняємо карту (ховаємо в колоду, беремо нову)
+                        controller.ExchangeCard(cardId, isPlayerCard);
+                        info.CardsExchanged++;
+
+                        PanelParent.GetComponent<PanelManager>().UpdateExchangeTitle(info.CardsExchanged);
+
+                        // Перевіряємо ліміт після заміни
+                        if (info.CardsExchanged >= 2)
+                        {
+                            // Якщо це була друга карта - закриваємо меню і починаємо гру
+                            info.CanExchange = false;
+                            PanelParent.SetActive(false);
+                        }
+                        else
+                        {
+                            // Якщо це перша карта - просто оновлюємо вікно, щоб показати нову руку
+                            PanelParent.GetComponent<PanelManager>().ShowToExchange(info.HandList);
+                        }
+                    }
+                }
+                else
+                {
+                    //Debug.Log("Single Click! ");
+                    lastClick = Time.time;
+                }
+                break;
+
             // Emhyr random look
             case "view":
                 if ((lastClick + interval) > Time.time)
@@ -110,6 +151,29 @@ public class CardBtn : MonoBehaviour, IPointerClickHandler
                     lastClick = Time.time;
                 }
                 break;
+        }
+    }
+
+    public void OnPointerEnter(PointerEventData eventData)
+    {
+        // Коли мишка наведена на карту
+        Card card = controller.GetCardStats(cardId);
+        GameObject PanelParent = transform.parent.parent.parent.gameObject;
+
+        if (PanelParent.GetComponent<PanelManager>() != null)
+        {
+            PanelParent.GetComponent<PanelManager>().ShowAbilityDescription(card.ability);
+        }
+    }
+
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        // Коли мишка пішла з карти
+        GameObject PanelParent = transform.parent.parent.parent.gameObject;
+
+        if (PanelParent.GetComponent<PanelManager>() != null)
+        {
+            PanelParent.GetComponent<PanelManager>().HideAbilityDescription();
         }
     }
 }
