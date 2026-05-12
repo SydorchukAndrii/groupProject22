@@ -23,6 +23,7 @@ public class DeckController : MonoBehaviour
     public List<string> NFDecks;
     public List<string> SCDecks;
     public List<string> MDecks;
+    public List<string> UNDecks;
 
     //[HideInInspector] // List of all cards (each card has unique stats)
     public List<Card> allCards;
@@ -37,7 +38,8 @@ public class DeckController : MonoBehaviour
         Path.Combine(deckDir, "NR"),
         Path.Combine(deckDir, "NF"),
         Path.Combine(deckDir, "SC"),
-        Path.Combine(deckDir, "M") };
+        Path.Combine(deckDir, "M"),
+        Path.Combine(deckDir, "UN") };
 
         // Get Player Deck
         currentDeckPath = Path.Combine(Application.streamingAssetsPath, "__empty__.json");
@@ -72,6 +74,7 @@ public class DeckController : MonoBehaviour
         NFDecks.Clear();
         SCDecks.Clear();
         MDecks.Clear();
+        UNDecks.Clear();
 
         for (int i = 0; i < DecksPath.Count; i++) // For each faction
         {
@@ -100,6 +103,9 @@ public class DeckController : MonoBehaviour
                             break;
                         case 3: // M
                             MDecks.Add(filePath);
+                            break;
+                        case 4: // UN
+                            UNDecks.Add(filePath);
                             break;
                     }
                 }
@@ -221,6 +227,23 @@ public class DeckController : MonoBehaviour
                         isUnique = card.unique;
 
                     if ((card.faction == "SC") && isRow && card.ability != "leader" && isUnique)
+                        returned_list.Add(card);
+                }
+                break;
+            case "UN": // Returns all undead Units
+                foreach (Card card in cards_list)
+                {
+                    if (row == "all")
+                        isRow = true;
+                    else
+                        isRow = card.row.Contains(row);
+
+                    if (!getUnique)
+                        isUnique = true;
+                    else
+                        isUnique = card.unique;
+
+                    if ((card.faction == "UN") && isRow && card.ability != "leader" && isUnique)
                         returned_list.Add(card);
                 }
                 break;
@@ -364,6 +387,9 @@ public class DeckController : MonoBehaviour
             case "M":
                 newPath = Path.Combine(DecksPath[3], fileName);
                 break;
+            case "UN":
+                newPath = Path.Combine(DecksPath[4], fileName);
+                break;
             default:
                 newPath = Path.Combine(Application.persistentDataPath, "/Decks/errorDeck.json");
                 break;
@@ -412,6 +438,9 @@ public class DeckController : MonoBehaviour
                 newPath = DecksPath[2] + "/" + fileName;
                 break;
             case "M":
+                newPath = DecksPath[3] + "/" + fileName;
+                break;
+            case "UN":
                 newPath = DecksPath[3] + "/" + fileName;
                 break;
             default:
@@ -466,6 +495,9 @@ public class DeckController : MonoBehaviour
                 break;
             case "M":
                 filePath = MDecks[index];
+                break;
+            case "UN":
+                filePath = UNDecks[index];
                 break;
             default:
                 filePath = "Invalid path";

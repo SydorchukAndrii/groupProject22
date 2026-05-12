@@ -1547,6 +1547,196 @@
       "strength": 0,
       "row": "weather",
       "ability": "reduce_siege"
+    },
+    {
+      "_idstr": "skeleton",
+      "name": "Skeleton",
+      "_id": 300,
+      "faction": "UN",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "ghoul",
+      "name": "Ghoul",
+      "_id": 301,
+      "faction": "UN",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "zombie",
+      "name": "Zombie",
+      "_id": 302,
+      "faction": "UN",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": "tight_bond"
+    },
+    {
+      "_idstr": "crypt_monster",
+      "name": "Crypt Monster",
+      "_id": 303,
+      "faction": "UN",
+      "unique": false,
+      "strength": 1,
+      "row": "close",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "knight",
+      "name": "Knight",
+      "_id": 304,
+      "faction": "UN",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "spectral_archer",
+      "name": "Spectral Archer",
+      "_id": 305,
+      "faction": "UN",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "acolite_lich",
+      "name": "Acolite Lich",
+      "_id": 306,
+      "faction": "UN",
+      "unique": false,
+      "strength": 5,
+      "row": "range",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "ghost_spirit",
+      "name": "Ghost Spirit",
+      "_id": 307,
+      "faction": "UN",
+      "unique": false,
+      "strength": 2,
+      "row": "range",
+      "ability": "morale_boost"
+    },
+    {
+      "_idstr": "bone_catapult",
+      "name": "Bone Catapult",
+      "_id": 308,
+      "faction": "UN",
+      "unique": false,
+      "strength": 6,
+      "row": "siege",
+      "ability": "tight_bond"
+    },
+    {
+      "_idstr": "skull_cannon",
+      "name": "Skull Cannon",
+      "_id": 309,
+      "faction": "UN",
+      "unique": false,
+      "strength": 7,
+      "row": "siege",
+      "ability": "morale_boost"
+    },
+    {
+      "_idstr": "arkon_the_cursed",
+      "name": "Arkon the Cursed",
+      "_id": 310,
+      "faction": "UN",
+      "unique": true,
+      "strength": 15,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "lady_sorrow",
+      "name": "Lady Sorrow",
+      "_id": 311,
+      "faction": "UN",
+      "unique": true,
+      "strength": 10,
+      "row": "close",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "the_first_vampire",
+      "name": "The First Vampire",
+      "_id": 312,
+      "faction": "UN",
+      "unique": true,
+      "strength": 10,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "malakor",
+      "name": "Malakor",
+      "_id": 313,
+      "faction": "UN",
+      "unique": true,
+      "strength": 10,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "bone_dragon",
+      "name": "Bone Dragon",
+      "_id": 314,
+      "faction": "UN",
+      "unique": true,
+      "strength": 11,
+      "row": "siege",
+      "ability": null
+    },
+    {
+      "_idstr": "lord_necromancer",
+      "name": "Lord Necromancer",
+      "_id": 315,
+      "faction": "UN",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "the_ghost_king",
+      "name": "The Ghost King",
+      "_id": 316,
+      "faction": "UN",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "cold_lich",
+      "name": "Cold Lich",
+      "_id": 317,
+      "faction": "UN",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "guard_of_the_graves",
+      "name": "Guard of the Graves",
+      "_id": 318,
+      "faction": "UN",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
     }
   ]
 }

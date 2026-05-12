@@ -31,10 +31,15 @@ public class StatsManager : MonoBehaviour
                 deck_name = "Scoia'tel";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[3];
                 break;
-            //case "SK":
-            //    deck_name = "Skellige";
-            //    shield_faction = factionShields[4];
-            //    break;
+            case "UD":
+                deck_name = "Undead";
+                transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[0];
+                break;
+
+                //case "SK":
+                //    deck_name = "Skellige";
+                //    shield_faction = factionShields[4];
+                //    break;
 
         }
         transform.Find("TextInfo").Find("Deck").GetComponent<TextMeshProUGUI>().text = deck_name;

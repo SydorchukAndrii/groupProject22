@@ -20,7 +20,8 @@ public class SceneController : MonoBehaviour
     public TextAsset CardsDatabase;
     //public TextAsset PlayerDeck;
     public string PlayerDeck;
-    public TextAsset EnemyDeck;
+    //public TextAsset EnemyDeck;
+    public string enemyDeckPath;
 
     public GameObject PlayerField;
     public GameObject EnemyField;
@@ -60,6 +61,28 @@ public class SceneController : MonoBehaviour
 
         // Initialize AI
         AIManager = GetComponent<AIManager>();
+
+        // ---------- НОВИЙ КОД ДЛЯ ШІ ПОЧИНАЄТЬСЯ ТУТ ----------
+        string aiDecksFolder = Path.Combine(Application.streamingAssetsPath, "AI_Decks");
+
+        if (Directory.Exists(aiDecksFolder))
+        {
+            // Отримуємо список усіх JSON файлів у цій папці
+            string[] aiDecks = Directory.GetFiles(aiDecksFolder, "*.json");
+
+            if (aiDecks.Length > 0)
+            {
+                // Вибираємо випадкову колоду
+                int randomIndex = UnityEngine.Random.Range(0, aiDecks.Length);
+                enemyDeckPath = aiDecks[randomIndex];
+                Debug.Log("AI selected deck: " + enemyDeckPath);
+            }
+        }
+        else
+        {
+            // Резервний варіант, якщо папки немає
+            enemyDeckPath = Path.Combine(Application.streamingAssetsPath, "player_default.json");
+        }
 
         // Setup the battle
         Debug.Log("Starting battle...");
@@ -141,7 +164,7 @@ public class SceneController : MonoBehaviour
         // TODO: Avatar
 
         // Setup Enemy Info
-        Deck oppDeck = JsonUtility.FromJson<Deck>(EnemyDeck.text);
+        Deck oppDeck = JsonUtility.FromJson<Deck>(File.ReadAllText(enemyDeckPath));
         // TODO: Name
         // TODO: Avatar
 

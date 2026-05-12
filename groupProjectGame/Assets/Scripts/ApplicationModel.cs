@@ -26,6 +26,7 @@ public class ApplicationModel : MonoBehaviour
         string NFDecks = Path.Combine(deckDir, "NF");
         string SCDecks = Path.Combine(deckDir, "SC");
         string MDecks = Path.Combine(deckDir, "M");
+        string UNDecks = Path.Combine(deckDir, "UN");
 
         // Create directories if !exist
         if (!Directory.Exists(deckDir))
@@ -38,6 +39,8 @@ public class ApplicationModel : MonoBehaviour
             Directory.CreateDirectory(SCDecks);
         if (!Directory.Exists(MDecks))
             Directory.CreateDirectory(MDecks);
+        if (!Directory.Exists(UNDecks))
+            Directory.CreateDirectory(UNDecks);
     }
 
     // Gets the last selected player deck
