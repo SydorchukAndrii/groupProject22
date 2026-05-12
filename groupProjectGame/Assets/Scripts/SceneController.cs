@@ -305,19 +305,6 @@ public class SceneController : MonoBehaviour
         {
             bool there_is_cow = false;
 
-            if (info.Faction == "M")
-            {
-                random_unit = -1;
-                List<int> all_monsters = new List<int>(info.CloseList.Count + info.RangeList.Count + info.SiegeList.Count);
-                System.Random rnd = new System.Random();
-                all_monsters.AddRange(info.CloseList);
-                all_monsters.AddRange(info.RangeList);
-                all_monsters.AddRange(info.SiegeList);
-                if (all_monsters.Count > 0)
-                    random_unit = all_monsters[rnd.Next(all_monsters.Count)];
-                Debug.Log("Chosen Random: " + random_unit);
-            }
-
             // Clear unit fields
             if (info.CloseList.Count > 0)
                 for (int i = 0; i < info.CloseList.Count; i++)
@@ -2514,6 +2501,29 @@ public class SceneController : MonoBehaviour
         my_object.transform.Find("Leader").GetComponent<LeaderManager>().leaderId = leader_id;
         my_object.transform.Find("Leader").GetComponent<LeaderManager>().type = my_card.row;
         CreateCardObjects(my_object.transform.Find("Leader").Find("Holder").gameObject, one_card, false, is_player_deck);
+
+        // --- АВТОМАТИЧНА АВАТАРКА З ЛІДЕРА ---
+        Sprite leaderSprite = Resources.Load<Sprite>("Cards/List/135x87/" + leader_id);
+
+        if (leaderSprite != null)
+        {
+            Transform statsTransform = my_object.transform.Find("Stats");
+            if (statsTransform != null)
+            {
+                // Додаємо ще одне .Find("Image"), щоб зайти всередину Avatar
+                Transform avatarImageTransform = statsTransform.Find("Avatar").Find("Image");
+
+                if (avatarImageTransform != null)
+                {
+                    Image avatarImage = avatarImageTransform.GetComponent<Image>();
+                    if (avatarImage != null)
+                    {
+                        avatarImage.sprite = leaderSprite;
+                    }
+                }
+            }
+        }
+        // -------------------------------------
 
         // Set leader card ability here if passive
         my_object.transform.Find("Leader").GetComponent<LeaderManager>().UISetPassive();

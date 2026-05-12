@@ -19,26 +19,6 @@
       "ability": null
     },
     {
-      "_idstr": "arachas_1",
-      "name": "Arachas 1",
-      "_id": 1,
-      "faction": "M",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "arachas_behemoth",
-      "name": "Arachas Behemoth",
-      "_id": 2,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": "muster"
-    },
-    {
       "_idstr": "assire_var_anahid",
       "name": "Assire var Anahid",
       "_id": 3,
@@ -89,16 +69,6 @@
       "ability": "tight_bond"
     },
     {
-      "_idstr": "botchling",
-      "name": "Botchling",
-      "_id": 8,
-      "faction": "M",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "bovine_defense_force",
       "name": "Bovine Defense Force",
       "_id": 9,
@@ -129,16 +99,6 @@
       "ability": "tight_bond"
     },
     {
-      "_idstr": "celaeno_harpy",
-      "name": "Celaeno Harpy",
-      "_id": 12,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "close_range",
-      "ability": null
-    },
-    {
       "_idstr": "ciaran_aep_easnillien",
       "name": "Ciaran aep Easnillien",
       "_id": 13,
@@ -156,16 +116,6 @@
       "unique": true,
       "strength": 15,
       "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "cockatrice",
-      "name": "Cockatrice",
-      "_id": 15,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
       "ability": null
     },
     {
@@ -187,36 +137,6 @@
       "strength": 5,
       "row": "range",
       "ability": "tight_bond"
-    },
-    {
-      "_idstr": "crone_brewess",
-      "name": "Crone Brewess",
-      "_id": 18,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "crone_weavess",
-      "name": "Crone Weavess",
-      "_id": 19,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "crone_whispess",
-      "name": "Crone Whispess",
-      "_id": 20,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": "muster"
     },
     {
       "_idstr": "cynthia",
@@ -279,16 +199,6 @@
       "ability": null
     },
     {
-      "_idstr": "draug",
-      "name": "Draug",
-      "_id": 27,
-      "faction": "M",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "dun_banner_medic",
       "name": "Dun Banner Medic",
       "_id": 28,
@@ -307,16 +217,6 @@
       "strength": 3,
       "row": "close",
       "ability": "muster"
-    },
-    {
-      "_idstr": "earth_elemental",
-      "name": "Earth Elemental",
-      "_id": 30,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": null
     },
     {
       "_idstr": "eithne",
@@ -399,66 +299,6 @@
       "ability": null
     },
     {
-      "_idstr": "endrega",
-      "name": "Endrega",
-      "_id": 39,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "eredin_breacc_glas_the_treacherous",
-      "name": "Eredin Breacc Glas The Treacherous",
-      "_id": 40,
-      "faction": "M",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "eredin_bringer_of_death",
-      "name": "Eredin Bringer of Death",
-      "_id": 41,
-      "faction": "M",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "eredin_commander_of_the_red_riders",
-      "name": "Eredin Commander of the Red Riders",
-      "_id": 42,
-      "faction": "M",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "eredin_destroyer_of_worlds",
-      "name": "Eredin Destroyer of Worlds",
-      "_id": 43,
-      "faction": "M",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "eredin_king_of_the_wild_hunt",
-      "name": "Eredin King of the Wild Hunt",
-      "_id": 44,
-      "faction": "M",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
       "_idstr": "esterad_thyssen",
       "name": "Esterad Thyssen",
       "_id": 45,
@@ -479,16 +319,6 @@
       "ability": "medic"
     },
     {
-      "_idstr": "fiend",
-      "name": "Fiend",
-      "_id": 47,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "filavandrel_aen_fidhail",
       "name": "Filavandrel aen Fidhail",
       "_id": 48,
@@ -496,26 +326,6 @@
       "unique": false,
       "strength": 6,
       "row": "close_range",
-      "ability": null
-    },
-    {
-      "_idstr": "fire_elemental",
-      "name": "Fire Elemental",
-      "_id": 49,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "foglet",
-      "name": "Foglet",
-      "_id": 50,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "siege",
       "ability": null
     },
     {
@@ -569,16 +379,6 @@
       "ability": "leader"
     },
     {
-      "_idstr": "forktail",
-      "name": "Forktail",
-      "_id": 56,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "francesca_findabair_daisy_of_the_valle",
       "name": "Francesca Findabair Daisy of The Valle",
       "_id": 57,
@@ -629,32 +429,12 @@
       "ability": "leader"
     },
     {
-      "_idstr": "frightener",
-      "name": "Frightener",
-      "_id": 62,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "fringilla_vigo",
       "name": "Fringilla Vigo",
       "_id": 63,
       "faction": "NF",
       "unique": false,
       "strength": 6,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "gargoyle",
-      "name": "Gargoyle",
-      "_id": 64,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
       "row": "range",
       "ability": null
     },
@@ -689,46 +469,6 @@
       "ability": null
     },
     {
-      "_idstr": "ghoul_3",
-      "name": "Ghoul 3",
-      "_id": 68,
-      "faction": "M",
-      "unique": false,
-      "strength": 1,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "grave_hag",
-      "name": "Grave Hag",
-      "_id": 69,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "griffin",
-      "name": "Griffin",
-      "_id": 70,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "harpy",
-      "name": "Harpy",
-      "_id": 71,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "close_range",
-      "ability": null
-    },
-    {
       "_idstr": "havekar_healer_3",
       "name": "Havekar Healer 3",
       "_id": 72,
@@ -759,16 +499,6 @@
       "ability": null
     },
     {
-      "_idstr": "ice_giant",
-      "name": "Ice Giant",
-      "_id": 75,
-      "faction": "M",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": null
-    },
-    {
       "_idstr": "ida_emean_aep_sivney",
       "name": "Ida Emean aep Sivney",
       "_id": 76,
@@ -776,16 +506,6 @@
       "unique": false,
       "strength": 6,
       "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "imlerith",
-      "name": "Imlerith",
-      "_id": 77,
-      "faction": "M",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
       "ability": null
     },
     {
@@ -839,32 +559,12 @@
       "ability": "morale_boost"
     },
     {
-      "_idstr": "kayran",
-      "name": "Kayran",
-      "_id": 83,
-      "faction": "M",
-      "unique": true,
-      "strength": 8,
-      "row": "close_range",
-      "ability": "morale_boost"
-    },
-    {
       "_idstr": "keira_metz",
       "name": "Keira Metz",
       "_id": 84,
       "faction": "NR",
       "unique": false,
       "strength": 5,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "leshen",
-      "name": "Leshen",
-      "_id": 85,
-      "faction": "M",
-      "unique": true,
-      "strength": 10,
       "row": "range",
       "ability": null
     },
@@ -949,16 +649,6 @@
       "ability": "tight_bond"
     },
     {
-      "_idstr": "nekker_3",
-      "name": "Nekker 3",
-      "_id": 94,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
       "_idstr": "olgierd_von_everec",
       "name": "Olgierd von Everec",
       "_id": 95,
@@ -976,16 +666,6 @@
       "unique": true,
       "strength": 10,
       "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "plague_maiden",
-      "name": "Plague Maiden",
-      "_id": 97,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
       "ability": null
     },
     {
@@ -1219,16 +899,6 @@
       "ability": null
     },
     {
-      "_idstr": "toad",
-      "name": "Toad",
-      "_id": 121,
-      "faction": "M",
-      "unique": false,
-      "strength": 7,
-      "row": "range",
-      "ability": "scorch_range"
-    },
-    {
       "_idstr": "toruviel",
       "name": "Toruviel",
       "_id": 122,
@@ -1257,56 +927,6 @@
       "strength": 7,
       "row": "close",
       "ability": null
-    },
-    {
-      "_idstr": "vampire_bruxa",
-      "name": "Vampire Bruxa",
-      "_id": 125,
-      "faction": "M",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "vampire_ekimmara",
-      "name": "Vampire Ekimmara",
-      "_id": 126,
-      "faction": "M",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "vampire_fleder",
-      "name": "Vampire Fleder",
-      "_id": 127,
-      "faction": "M",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "vampire_garkain",
-      "name": "Vampire Garkain",
-      "_id": 128,
-      "faction": "M",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "vampire_katakan",
-      "name": "Vampire Katakan",
-      "_id": 129,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": "muster"
     },
     {
       "_idstr": "vanhemar",
@@ -1396,26 +1016,6 @@
       "unique": false,
       "strength": 5,
       "row": "close_range",
-      "ability": null
-    },
-    {
-      "_idstr": "werewolf",
-      "name": "Werewolf",
-      "_id": 139,
-      "faction": "M",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "wyvern",
-      "name": "Wyvern",
-      "_id": 140,
-      "faction": "M",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
       "ability": null
     },
     {

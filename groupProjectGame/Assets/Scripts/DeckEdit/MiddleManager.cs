@@ -68,9 +68,6 @@ public class MiddleManager : MonoBehaviour
             case "SC":
                 deck_paths_list = deckController.SCDecks;
                 break;
-            case "M":
-                deck_paths_list = deckController.MDecks;
-                break;
             case "UN":
                 deck_paths_list = deckController.UNDecks;
                 break;

@@ -132,18 +132,6 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 458248937532685719}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &217374056 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4472262641451055309, guid: 172c90d5000347d4dbd1b749f313070c,
-    type: 3}
-  m_PrefabInstance: {fileID: 657734806}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &289557631 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9085614263324131956, guid: 4a9568e885d265a4b827bda1e8fbf4f4,
@@ -502,6 +490,11 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2527920436136844054, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_fontSize
+      value: 46.4
+      objectReference: {fileID: 0}
     - target: {fileID: 2527920436252215407, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
       propertyPath: m_Sprite
@@ -628,12 +621,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4472262639910918071, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_fontSize
+      value: 67.55
+      objectReference: {fileID: 0}
     - target: {fileID: 4472262639998224346, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 5370954c32ebb604e9d5ae18d2013c93,
         type: 3}
+    - target: {fileID: 4472262640116230087, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -86.4
+      objectReference: {fileID: 0}
     - target: {fileID: 4472262640400581442, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
       propertyPath: m_text
@@ -684,6 +687,16 @@ PrefabInstance:
       propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
       value: 1801810542
       objectReference: {fileID: 0}
+    - target: {fileID: 4472262641265809996, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_fontSize
+      value: 39.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4472262641865885885, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -86
+      objectReference: {fileID: 0}
     - target: {fileID: 6504896715424711866, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -700,6 +713,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: 170dd494fd8082c40ba8bbe6214650c3,
         type: 3}
+    - target: {fileID: 6525710786867022936, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_fontSize
+      value: 46.4
+      objectReference: {fileID: 0}
     - target: {fileID: 6525710786895800998, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
       propertyPath: m_LocalPosition.y
@@ -771,8 +789,15 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8545287069172587080, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_fontSize
+      value: 46.4
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4472262641808349582, guid: 172c90d5000347d4dbd1b749f313070c, type: 3}
+    - {fileID: 4472262641451055311, guid: 172c90d5000347d4dbd1b749f313070c, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 172c90d5000347d4dbd1b749f313070c, type: 3}
@@ -1237,18 +1262,6 @@ RectTransform:
     type: 3}
   m_PrefabInstance: {fileID: 9206754994372249950}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2099699834 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4472262641451055309, guid: 172c90d5000347d4dbd1b749f313070c,
-    type: 3}
-  m_PrefabInstance: {fileID: 458248937532685719}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &2127944993
 GameObject:
   m_ObjectHideFlags: 0
@@ -1301,13 +1314,13 @@ MonoBehaviour:
   WeatherField: {fileID: 1716941889}
   CardsDatabase: {fileID: 4900000, guid: b959cbc5c3159e64285fcc2d6c64172b, type: 3}
   PlayerDeck: 
-  EnemyDeck: {fileID: 4900000, guid: 91a8115580686d848a7c0bc89efe114f, type: 3}
+  enemyDeckPath: 
   PlayerField: {fileID: 35476508}
   EnemyField: {fileID: 657734807}
   allCards: []
   PlayerInfo:
     Name: Player
-    Avatar: {fileID: 2099699834}
+    Avatar: {fileID: 0}
     DeckBSprite: {fileID: 0}
     Faction: 
     Leader: 0
@@ -1336,7 +1349,7 @@ MonoBehaviour:
     RoundsScore: 
   EnemyInfo:
     Name: Opponent
-    Avatar: {fileID: 217374056}
+    Avatar: {fileID: 0}
     DeckBSprite: {fileID: 0}
     Faction: 
     Leader: 0
@@ -1505,6 +1518,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2527920436136844054, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
+      propertyPath: m_fontSize
+      value: 46.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2527920436136844054, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
       propertyPath: m_textInfo.lineCount
       value: 1
       objectReference: {fileID: 0}
@@ -1646,7 +1664,7 @@ PrefabInstance:
     - target: {fileID: 4472262639910918071, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
       propertyPath: m_fontSize
-      value: 53.7
+      value: 67.55
       objectReference: {fileID: 0}
     - target: {fileID: 4472262639910918071, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
@@ -1667,6 +1685,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_textInfo.characterCount
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4472262640116230087, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -86
       objectReference: {fileID: 0}
     - target: {fileID: 4472262640400581442, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
@@ -1720,6 +1743,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4472262641265809996, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
+      propertyPath: m_fontSize
+      value: 39.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4472262641265809996, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
       propertyPath: m_textInfo.lineCount
       value: 1
       objectReference: {fileID: 0}
@@ -1737,6 +1765,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_textInfo.characterCount
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4472262641865885885, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -86
       objectReference: {fileID: 0}
     - target: {fileID: 4472262641874677762, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
@@ -1762,6 +1795,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_textInfo.characterCount
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 6525710786867022936, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
+      propertyPath: m_fontSize
+      value: 46.4
       objectReference: {fileID: 0}
     - target: {fileID: 6525710786867022936, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
@@ -1835,6 +1873,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8545287069172587080, guid: 172c90d5000347d4dbd1b749f313070c,
         type: 3}
+      propertyPath: m_fontSize
+      value: 46.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8545287069172587080, guid: 172c90d5000347d4dbd1b749f313070c,
+        type: 3}
       propertyPath: m_textInfo.lineCount
       value: 1
       objectReference: {fileID: 0}
@@ -1854,7 +1897,9 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4472262641808349582, guid: 172c90d5000347d4dbd1b749f313070c, type: 3}
+    - {fileID: 4472262641451055311, guid: 172c90d5000347d4dbd1b749f313070c, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 172c90d5000347d4dbd1b749f313070c, type: 3}

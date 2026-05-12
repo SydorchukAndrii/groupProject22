@@ -15,10 +15,6 @@ public class StatsManager : MonoBehaviour
     {
         switch (deck_name)
         {
-            case "M":
-                deck_name = "Monsters";
-                transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[0];
-                break;
             case "NF":
                 deck_name = "Nilfgaard";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[1];
@@ -31,7 +27,7 @@ public class StatsManager : MonoBehaviour
                 deck_name = "Scoia'tel";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[3];
                 break;
-            case "UD":
+            case "UN":
                 deck_name = "Undead";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[0];
                 break;

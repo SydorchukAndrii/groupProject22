@@ -267,11 +267,6 @@ public class CollectionManager : MonoBehaviour
                 Select(selectedTab);
                 break;
             case 3:
-                faction = "M";
-                factionPerk.text = "Keep one random unit on the board after each round";
-                Select(selectedTab);
-                break;
-            case 4:
                 faction = "UN";
                 factionPerk.text = "Keep one random unit on the board after each round";
                 Select(selectedTab);
@@ -303,9 +298,6 @@ public class CollectionManager : MonoBehaviour
                     break;
                 case "SC":
                     deckController.my_deck.Leader = 57;
-                    break;
-                case "M":
-                    deckController.my_deck.Leader = 40;
                     break;
                 case "UN":
                     deckController.my_deck.Leader = 315;

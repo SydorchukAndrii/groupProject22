@@ -25,7 +25,6 @@ public class ApplicationModel : MonoBehaviour
         string NRDecks = Path.Combine(deckDir, "NR");
         string NFDecks = Path.Combine(deckDir, "NF");
         string SCDecks = Path.Combine(deckDir, "SC");
-        string MDecks = Path.Combine(deckDir, "M");
         string UNDecks = Path.Combine(deckDir, "UN");
 
         // Create directories if !exist
@@ -37,8 +36,6 @@ public class ApplicationModel : MonoBehaviour
             Directory.CreateDirectory(NFDecks);
         if (!Directory.Exists(SCDecks))
             Directory.CreateDirectory(SCDecks);
-        if (!Directory.Exists(MDecks))
-            Directory.CreateDirectory(MDecks);
         if (!Directory.Exists(UNDecks))
             Directory.CreateDirectory(UNDecks);
     }
