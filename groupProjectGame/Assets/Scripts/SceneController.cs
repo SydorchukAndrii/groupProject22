@@ -45,7 +45,10 @@ public class SceneController : MonoBehaviour
     public bool disableLeader;
     public bool swapActivated;
 
+    public BannerManager bannerManager;
+
     private AIManager AIManager;
+
 
     private void Start()
     {
@@ -225,7 +228,7 @@ public class SceneController : MonoBehaviour
         //PlayerInfo.RangeList = new List<int> { 31, 5, 13 };
     }
 
-    private void ManageOutcome()
+    private IEnumerator ManageOutcome()
     {
         battleState = BattleState.ROUNDOVER;
         int player_total = GetTotalScore(true, "all");
@@ -239,11 +242,13 @@ public class SceneController : MonoBehaviour
         {
             EnemyInfo.Lives--;
             round_winner = "player";
+            bannerManager.ShowBanner("You won the round!", "win");
         }
         else if (enemy_total > player_total)
         {
             PlayerInfo.Lives--;
             round_winner = "enemy";
+            bannerManager.ShowBanner("Opponent won the round!", "lose");
         }
         else if (enemy_total == player_total)
         {
@@ -263,6 +268,7 @@ public class SceneController : MonoBehaviour
                 PlayerInfo.Lives--;
                 EnemyInfo.Lives--;
                 round_winner = "none";
+                bannerManager.ShowBanner("Draw!", "start");
             }
         }
         else
@@ -270,6 +276,8 @@ public class SceneController : MonoBehaviour
             Debug.LogError("ManageOutcome(): Unexpected Error !");
             round_winner = "error";
         }
+
+        yield return new WaitForSeconds(2.5f);
 
         // Update UI Gems;
         PlayerField.transform.Find("Stats").GetComponent<StatsManager>().UIUpdateGemLives(PlayerInfo.Lives);
@@ -461,6 +469,14 @@ public class SceneController : MonoBehaviour
         // Play next round
         PlayerInfo.hasPassed = false;
         EnemyInfo.hasPassed = false;
+
+        // Скидаємо прапорець показу банера
+        EnemyInfo.passBannerShown = false;
+        PlayerInfo.passBannerShown = false;
+
+        PlayerInfo.turnBannerShownAfterPass = false;
+        EnemyInfo.turnBannerShownAfterPass = false;
+
         StartCoroutine(FirstTurnPicker());
     }
 
@@ -592,6 +608,14 @@ public class SceneController : MonoBehaviour
             yield return null;
         }
 
+        // --- 3. ВСТАВ БАНЕР ОСЬ ТУТ (після циклу) ---
+        // Тепер він з'явиться рівно в момент закриття панелі
+        bannerManager.ShowBanner("Round Start", "start");
+
+        // Можна додати невеличку паузу, щоб гравець встиг побачити напис
+        yield return new WaitForSeconds(1.5f);
+        // --------------------------------------------
+
         //------------Scoia'tel: Player with this deck chooses who begins each round-------------//
         if (PlayerInfo.Faction == "SC" && EnemyInfo.Faction != "SC")
         {
@@ -616,51 +640,90 @@ public class SceneController : MonoBehaviour
 
     public IEnumerator PlayerTurn()
     {
-        if (PlayerInfo.hasPassed)
+        if (PlayerInfo.hasPassed) { CheckRoundEnd(); yield break; }
+
+        // Показуємо банер, якщо: 
+        // 1. Опонент ще не пасанув (звичайний обмін ходами)
+        // 2. Опонент пасанув, але ми ще жодного разу не показали банер "Ваш хід" у цій фазі
+        if (!EnemyInfo.hasPassed || !PlayerInfo.turnBannerShownAfterPass)
         {
-            CheckRoundEnd();
-            yield break;
+            bannerManager.ShowBanner("Your turn!", "player", PlayerInfo.Faction);
+            if (EnemyInfo.hasPassed) PlayerInfo.turnBannerShownAfterPass = true;
         }
+
         yield return new WaitForSeconds(1f);
-        Debug.Log("Player Turn !");
         battleState = BattleState.PLAYERTURN;
     }
 
     public IEnumerator EnemyTurn()
     {
-        if (EnemyInfo.hasPassed)
+        if (EnemyInfo.hasPassed) { CheckRoundEnd(); yield break; }
+
+        if (!PlayerInfo.hasPassed || !EnemyInfo.turnBannerShownAfterPass)
         {
-            CheckRoundEnd();
-            yield break;
+            bannerManager.ShowBanner("Opponent's turn", "enemy", EnemyInfo.Faction);
+            if (PlayerInfo.hasPassed) EnemyInfo.turnBannerShownAfterPass = true;
         }
+
         battleState = BattleState.ENEMYTURN;
-        Debug.Log("Enemey Turn !");
-        yield return new WaitForSeconds(2f); // Order of this is essential
+        yield return new WaitForSeconds(2f);
         AIManager.AIStartTurn();
-        //StartCoroutine(PlayerTurn()); Turn is started from directly place card (enemy)
     }
 
     public void CheckRoundEnd()
     {
         if (PlayerInfo.hasPassed && EnemyInfo.hasPassed)
         {
-            // Both passed, round has ended
+            // Обидва пасанули - завершуємо раунд
             battleState = BattleState.ROUNDOVER;
-            Debug.Log("Round has ended");
-
-            // Either PrepareNextRound() or ConcludeBattle(); // Depending on Lives
             PlayerInfo.hasPassed = false;
             EnemyInfo.hasPassed = false;
-            ManageOutcome();
+            StartCoroutine(ManageOutcome());
         }
         else if (PlayerInfo.hasPassed && !EnemyInfo.hasPassed)
         {
-            StartCoroutine(EnemyTurn());
+            // ПРАВИЛО: Якщо ГРАВЕЦЬ пасанув
+            if (!PlayerInfo.passBannerShown)
+            {
+                bannerManager.ShowBanner("Round passed", "pass");
+                PlayerInfo.passBannerShown = true;
+                // Чекаємо 2.5с (час анімації банера пасу), перш ніж показати хід ворога
+                StartCoroutine(DelayedEnemyTurn(2.5f));
+            }
+            else
+            {
+                // Якщо банер пасу вже показували раніше, просто ходимо
+                StartCoroutine(EnemyTurn());
+            }
         }
         else if (!PlayerInfo.hasPassed && EnemyInfo.hasPassed)
         {
-            StartCoroutine(PlayerTurn());
+            // ПРАВИЛО: Якщо ОПОНЕНТ пасанув
+            if (!EnemyInfo.passBannerShown)
+            {
+                bannerManager.ShowBanner("Your opponent has passed", "pass");
+                EnemyInfo.passBannerShown = true;
+                // Чекаємо 2.5с, перш ніж показати хід гравця
+                StartCoroutine(DelayedPlayerTurn(2.5f));
+            }
+            else
+            {
+                // ВАЖЛИВО: Прибрали запуск PlayerTurn звідси, якщо банер щойно запустився
+                StartCoroutine(PlayerTurn());
+            }
         }
+    }
+
+    IEnumerator DelayedEnemyTurn(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        StartCoroutine(EnemyTurn());
+    }
+
+    IEnumerator DelayedPlayerTurn(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        StartCoroutine(PlayerTurn());
     }
 
     // Highlights the field based on the selected card's stats
@@ -1071,6 +1134,9 @@ public class SceneController : MonoBehaviour
         public bool hasPassed = false;
         public int Lives = 2;
         public List<int> RoundsScore = new List<int>(3);
+
+        public bool passBannerShown = false;
+        public bool turnBannerShownAfterPass = false;
     }
 
     //-----------------------------------------Generate Deck, Exchange / Discard---------------------------------//
