@@ -581,7 +581,9 @@ public class SceneController : MonoBehaviour
         if (PlayerInfo.CanExchange)
         {
             Panel.SetActive(true);
-            Panel.GetComponent<PanelManager>().ShowToExchange(PlayerInfo.HandList);
+            PanelManager pm = Panel.GetComponent<PanelManager>();
+            pm.UpdateExchangeTitle(0); // Встановлюємо 0/2 ТІЛЬКИ ПРИ ВІДКРИТТІ
+            pm.ShowToExchange(PlayerInfo.HandList);
         }
 
         // Wait for all players to either redraw or skip

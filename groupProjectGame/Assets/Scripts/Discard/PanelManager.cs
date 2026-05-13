@@ -78,8 +78,6 @@ public class PanelManager : MonoBehaviour
 
     public void ShowToExchange(List<int> hand_list)
     {
-        UpdateExchangeTitle(0);
-
         Debug.Log("Фаза Муллігану: Виберіть карти для заміни!");
         for (int i = 0; i < container.transform.childCount; i++)
             Destroy(container.transform.GetChild(i).gameObject);

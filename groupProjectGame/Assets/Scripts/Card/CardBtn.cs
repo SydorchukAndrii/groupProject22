@@ -44,36 +44,47 @@ public class CardBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler
                 {
                     Debug.Log("Reviving card: " + cardId);
 
-                    // Panel GameObject
-                    GameObject PanelParent = transform.parent.parent.parent.gameObject;
+                    // 1. Знаходимо панель через компонент (найнадійніший спосіб)
+                    PanelManager panel = GetComponentInParent<PanelManager>();
 
-                    Card card = controller.GetCardStats(cardId);
+                    Card card = controller.GetCardStats(cardId); //
                     GameObject instantiatedCard = Instantiate(CardPrefab);
                     instantiatedCard.name = card._id.ToString();
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().name = card.name;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>()._id = card._id;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>()._idstr = card._idstr;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().faction = card.faction;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().unique = card.unique;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().strength = card.strength;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().row = card.row;
-                    instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().ability = card.ability;
+
+                    // Заповнення характеристик карти
+                    CardStats stats = instantiatedCard.transform.Find("Stats").GetComponent<CardStats>();
+                    stats.name = card.name;
+                    stats._id = card._id;
+                    stats._idstr = card._idstr;
+                    stats.faction = card.faction;
+                    stats.unique = card.unique;
+                    stats.strength = card.strength;
+                    stats.row = card.row;
+                    stats.ability = card.ability;
+
                     if (isPlayerCard)
                         instantiatedCard.tag = "Player";
                     else
                         instantiatedCard.tag = "Enemy";
 
-                    controller.PlayBtnCleanUp(field, cardId, isPlayerCard);
+                    // Очистка після вибору (видалення з відбою/колоди)
+                    controller.PlayBtnCleanUp(field, cardId, isPlayerCard); //
 
                     instantiatedCard.transform.SetParent(tempObject.transform, false);
                     controller.selectedCard = instantiatedCard;
-                    controller.HighlightField(instantiatedCard.GetComponent<CardDisplay>().cardStats.GetComponent<CardStats>(), isPlayerCard);
-                    controller.SetHider(true);
-                    PanelParent.SetActive(false);
+
+                    // Підсвітка поля для виставлення карти
+                    controller.HighlightField(instantiatedCard.GetComponent<CardDisplay>().cardStats.GetComponent<CardStats>(), isPlayerCard); //
+                    controller.SetHider(true); //
+
+                    // 2. Закриваємо панель через знайдений об'єкт
+                    if (panel != null)
+                    {
+                        panel.gameObject.SetActive(false);
+                    }
                 }
                 else
                 {
-                    //Debug.Log("Single Click! ");
                     lastClick = Time.time;
                 }
                 break;
@@ -97,42 +108,42 @@ public class CardBtn : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler
                 break;
 
             // Заміна карт на початку гри (Мулліган)
+            // Заміна карт на початку гри (Мулліган)
             case "exchange":
-                if ((lastClick + interval) > Time.time) // Перевірка на подвійний клік
+                if ((lastClick + interval) > Time.time)
                 {
                     MainInfo info;
                     if (isPlayerCard) info = controller.PlayerInfo;
                     else info = controller.EnemyInfo;
 
-                    // Перевіряємо, чи гравець ще не використав свій ліміт у 2 карти
                     if (info.CardsExchanged < 2)
                     {
-                        Debug.Log("Замінюємо карту: " + cardId);
-                        GameObject PanelParent = transform.parent.parent.parent.gameObject;
-
-                        // Міняємо карту (ховаємо в колоду, беремо нову)
+                        // 1. Міняємо карту
                         controller.ExchangeCard(cardId, isPlayerCard);
                         info.CardsExchanged++;
 
-                        PanelParent.GetComponent<PanelManager>().UpdateExchangeTitle(info.CardsExchanged);
+                        // 2. Знаходимо панель
+                        PanelManager panel = GetComponentInParent<PanelManager>();
+                        if (panel != null)
+                        {
+                            // 3. ОНОВЛЮЄМО ТЕКСТ (тепер він не скинеться)
+                            panel.UpdateExchangeTitle(info.CardsExchanged);
 
-                        // Перевіряємо ліміт після заміни
-                        if (info.CardsExchanged >= 2)
-                        {
-                            // Якщо це була друга карта - закриваємо меню і починаємо гру
-                            info.CanExchange = false;
-                            PanelParent.SetActive(false);
-                        }
-                        else
-                        {
-                            // Якщо це перша карта - просто оновлюємо вікно, щоб показати нову руку
-                            PanelParent.GetComponent<PanelManager>().ShowToExchange(info.HandList);
+                            if (info.CardsExchanged >= 2)
+                            {
+                                info.CanExchange = false;
+                                panel.gameObject.SetActive(false);
+                            }
+                            else
+                            {
+                                // 4. Оновлюємо карти (вже без скидання тексту всередині)
+                                panel.ShowToExchange(info.HandList);
+                            }
                         }
                     }
                 }
                 else
                 {
-                    //Debug.Log("Single Click! ");
                     lastClick = Time.time;
                 }
                 break;
