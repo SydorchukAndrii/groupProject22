@@ -1,7 +1,8 @@
-﻿using System.Collections.Generic;
+﻿using System.Collections;
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 public class PanelManager : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class PanelManager : MonoBehaviour
     public GameObject cardBtn;
     public Image abilityImage;
     public TextMeshProUGUI titleText;
+    public ScrollRect scrollRect;
 
     public void ShowToPlay(string field, List<int> discard_list, bool is_player_card)
     {
@@ -78,6 +80,13 @@ public class PanelManager : MonoBehaviour
 
     public void ShowToExchange(List<int> hand_list)
     {
+        float savedScrollPos = 0f;
+        if (scrollRect != null)
+        {
+            // Зберігаємо горизонтальну позицію (від 0 до 1)
+            savedScrollPos = scrollRect.horizontalNormalizedPosition;
+        }
+
         Debug.Log("Фаза Муллігану: Виберіть карти для заміни!");
         for (int i = 0; i < container.transform.childCount; i++)
             Destroy(container.transform.GetChild(i).gameObject);
@@ -98,6 +107,21 @@ public class PanelManager : MonoBehaviour
         }
 
         ResizeContainer(hand_list.Count);
+
+        if (scrollRect != null)
+        {
+            StartCoroutine(RestoreScroll(savedScrollPos));
+        }
+    }
+
+    private IEnumerator RestoreScroll(float pos)
+    {
+        // ЧОМУ КОРУТИНА? Unity потрібен один кадр, щоб фізично 
+        // розставити нові карти по сітці. Якщо змінити скрол миттєво, він злетить.
+        yield return new WaitForEndOfFrame();
+
+        // Повертаємо скрол туди, де він був
+        scrollRect.horizontalNormalizedPosition = pos;
     }
 
     public void ResizeContainer(int cardsNum)
