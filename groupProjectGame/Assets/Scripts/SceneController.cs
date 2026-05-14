@@ -1023,10 +1023,18 @@ public class SceneController : MonoBehaviour
         // If decoy is activated, for card swapping
         if (swapActivated && CheckDecoyable(is_player_turn))
         {
-            // Continue swap
-            SetHider(true);
-            // TODO: AI FIX
-            return;
+            if (is_player_turn)
+            {
+                // Гравець чекає, поки клікне на карту
+                SetHider(true);
+                return;
+            }
+            else
+            {
+                // ШІ автоматично забирає карту
+                AIDecoyLogic();
+                return; // ActuallyDecoy сам передасть хід, тому перериваємо DirectlyPlaceCard
+            }
         }
         else
             swapActivated = false;
@@ -1050,7 +1058,7 @@ public class SceneController : MonoBehaviour
             info = EnemyInfo;
 
         info.hasPassed = true;
-        TurnCallBack(is_player_turn);
+        CheckRoundEnd();
     }
 
     public void TurnCallBack(bool is_player_turn)
@@ -2492,16 +2500,26 @@ public class SceneController : MonoBehaviour
         else
             info = EnemyInfo;
 
-        // Crop info.DiscardList: Only leave unit cards (no hero or special)
+        // Залишаємо тільки звичайні загони (без героїв)
         List<int> units = GetMedicList(info.DiscardList);
 
         if (units.Count > 0)
         {
-            Panel.SetActive(true);
-            Panel.GetComponent<PanelManager>().ShowToPlay("discard_list", units, is_player_turn);
-            return true; // Medic ability activated
+            if (is_player_turn)
+            {
+                // Для гравця показуємо панель вибору
+                Panel.SetActive(true);
+                Panel.GetComponent<PanelManager>().ShowToPlay("discard_list", units, is_player_turn);
+                return true; // Повертаємо true, щоб гра чекала вибору
+            }
+            else
+            {
+                // ДЛЯ ШІ: автоматично воскрешаємо випадкову карту без інтерфейсу
+                RndMedic(false);
+                return false; // Повертаємо false, щоб гра НЕ чекала і хід продовжився
+            }
         }
-        return false; // Medic ability not activated
+        return false; // Якщо скид порожній
     }
 
     // Restore random unit from discard
@@ -3030,5 +3048,32 @@ public class SceneController : MonoBehaviour
             yield return null;
         }
         cardGO.transform.position = targetRow.position;
+    }
+
+    private void AIDecoyLogic()
+    {
+        // Шукаємо доступну карту для повернення (ближній, дальній або облоговий ряд)
+        List<int> close = GetMedicList(EnemyInfo.CloseList);
+        List<int> range = GetMedicList(EnemyInfo.RangeList);
+        List<int> siege = GetMedicList(EnemyInfo.SiegeList);
+
+        int targetId = -1;
+        string targetRow = "";
+
+        // Беремо першу доступну карту
+        if (close.Count > 0) { targetId = close[0]; targetRow = "close"; }
+        else if (range.Count > 0) { targetId = range[0]; targetRow = "range"; }
+        else if (siege.Count > 0) { targetId = siege[0]; targetRow = "siege"; }
+
+        if (targetId != -1)
+        {
+            // Метод ActuallyDecoy сам перемістить карту в руку і передасть хід гравцю
+            ActuallyDecoy(targetId, targetRow, false);
+        }
+        else
+        {
+            // Якщо пусто (хоча перевірка CheckDecoyable мала б цього не допустити)
+            StartCoroutine(PlayerTurn());
+        }
     }
 }
