@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -385,21 +386,55 @@ public class AIManager : MonoBehaviour
     // Place the card
     private void PlaceCard(int cardId, string card_row)
     {
+        StartCoroutine(AIPlaySequence(cardId, card_row));
+    }
+    private IEnumerator AIPlaySequence(int cardId, string card_row)
+    {
+        controller.EnemyInfo.HandList.Remove(cardId);
+        controller.SetHandObject(controller.EnemyInfo.HandList, false);
+
         Card card = controller.GetCardStats(cardId);
         GameObject instantiatedCard = Instantiate(cardPrefab);
-        instantiatedCard.name = card._id.ToString();
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().name = card.name;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>()._id = card._id;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>()._idstr = card._idstr;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().faction = card.faction;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().unique = card.unique;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().strength = card.strength;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().row = card.row;
-        instantiatedCard.transform.Find("Stats").GetComponent<CardStats>().ability = card.ability;
+
+        CardStats stats = instantiatedCard.transform.Find("Stats").GetComponent<CardStats>();
+        stats.name = card.name;
+        stats._id = card._id;
+        stats._idstr = card._idstr;
+        stats.faction = card.faction;
+        stats.unique = card.unique;
+        stats.strength = card.strength;
+        stats.row = card.row;
+        stats.ability = card.ability;
+
         instantiatedCard.tag = "Enemy";
 
+        // --- ВИПРАВЛЕННЯ ТУТ ---
+        // 1. Замість Temp, робимо карту дочірньою до Canvas (enemyPreviewPos має бути в Canvas)
+        instantiatedCard.transform.SetParent(controller.enemyPreviewPos, false);
+
+        // 2. Ставимо її початкову позицію на Колоду Ворога!
+        instantiatedCard.transform.position = controller.EnemyField.transform.Find("Deck").position;
+        // -----------------------
+
+        if (controller.enemyPreviewPos != null)
+        {
+            if (controller.Panel.GetComponent<PanelManager>() != null)
+                controller.Panel.GetComponent<PanelManager>().ShowAbilityDescription(card.ability);
+
+            yield return StartCoroutine(controller.MoveToPreview(instantiatedCard, controller.enemyPreviewPos));
+        }
+
+        yield return new WaitForSeconds(1.5f);
+
+        if (controller.Panel.GetComponent<PanelManager>() != null)
+            controller.Panel.GetComponent<PanelManager>().HideAbilityDescription();
+
         GameObject cardRowGO = GetCardRowGO(card_row);
-        instantiatedCard.transform.SetParent(tempObject.transform, false);
+
+        if (cardRowGO != null)
+        {
+            yield return StartCoroutine(controller.MoveToRow(instantiatedCard, cardRowGO.transform));
+        }
 
         controller.DirectlyPlaceCard(instantiatedCard, cardRowGO, false);
     }

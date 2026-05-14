@@ -49,6 +49,9 @@ public class SceneController : MonoBehaviour
 
     private AIManager AIManager;
 
+    public Transform playerPreviewPos;
+    public Transform enemyPreviewPos;
+
 
     private void Start()
     {
@@ -1033,6 +1036,8 @@ public class SceneController : MonoBehaviour
             StartCoroutine(EnemyTurn());
         else
             StartCoroutine(PlayerTurn());
+
+        Destroy(card_go);
     }
 
     // Reference: PassManager event (hold to pass button)
@@ -2987,5 +2992,43 @@ public class SceneController : MonoBehaviour
     public void ToMainMenu()
     {
         SceneManager.LoadScene(0);
+    }
+
+    public IEnumerator MoveToPreview(GameObject cardGO, Transform targetPos)
+    {
+        float duration = 0.5f; // Час польоту в прев'ю
+        float elapsed = 0f;
+        Vector3 startPos = cardGO.transform.position;
+        Vector3 startScale = cardGO.transform.localScale;
+        Vector3 targetScale = new Vector3(1.3f, 1.3f, 1.3f); // Збільшуємо
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / duration;
+            cardGO.transform.position = Vector3.Lerp(startPos, targetPos.position, t);
+            cardGO.transform.localScale = Vector3.Lerp(startScale, targetScale, t);
+            yield return null;
+        }
+        cardGO.transform.position = targetPos.position;
+    }
+
+    public IEnumerator MoveToRow(GameObject cardGO, Transform targetRow)
+    {
+        float duration = 0.35f; // Час польоту на ігровий ряд
+        float elapsed = 0f;
+        Vector3 startPos = cardGO.transform.position;
+        Vector3 startScale = cardGO.transform.localScale;
+        Vector3 targetScale = new Vector3(1f, 1f, 1f); // Звичайний розмір
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+            float t = elapsed / duration;
+            cardGO.transform.position = Vector3.Lerp(startPos, targetRow.position, t);
+            cardGO.transform.localScale = Vector3.Lerp(startScale, targetScale, t);
+            yield return null;
+        }
+        cardGO.transform.position = targetRow.position;
     }
 }
