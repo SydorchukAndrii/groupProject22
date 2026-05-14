@@ -11,7 +11,7 @@ public class LeaderPicker : MonoBehaviour
 
     public List<int> NRLeaders = new List<int> { 51, 52, 53, 54, 55};
     public List<int> NFLeaders = new List<int> { 33, 34, 35, 36, 37};
-    public List<int> SCLeaders = new List<int> { 57 ,58, 59 ,60 ,61};
+    public List<int> ELLeaders = new List<int> { 57 ,58, 59 ,60 ,61};
     public List<int> UNLeaders = new List<int> { 315, 316, 317, 318 };
 
     private void Update()
@@ -41,8 +41,8 @@ public class LeaderPicker : MonoBehaviour
             case "NF":
                 CreateLeaders(NFLeaders);
                 break;
-            case "SC":
-                CreateLeaders(SCLeaders);
+            case "EL":
+                CreateLeaders(ELLeaders);
                 break;
             case "UN":
                 CreateLeaders(UNLeaders);

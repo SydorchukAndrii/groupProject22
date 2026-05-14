@@ -3,11 +3,26 @@ guid: 811067ee4cf1d6345b420d7d149268ae
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5510389731044026011
-    second: factionundeadtitle_0
+      213: -8730811532367957942
+    second: undead_0
   - first:
-      213: -1384407073432868112
-    second: factionundeadtitle_1
+      213: -4563608327526056789
+    second: undead_1
+  - first:
+      213: 5230171876590697068
+    second: undead_2
+  - first:
+      213: -4786066982779137998
+    second: undead_3
+  - first:
+      213: 7115029777385799466
+    second: undead_4
+  - first:
+      213: 6823012831543311579
+    second: undead_5
+  - first:
+      213: -6322888726326387911
+    second: undead_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -103,7 +118,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: factionundeadtitle_0
+      name: undead_0
       rect:
         serializedVersion: 2
         x: 0
@@ -118,20 +133,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 56919232cb92783b0800000000000000
-      internalID: -5510389731044026011
+      spriteID: a40f25c4b2de5d680800000000000000
+      internalID: -8730811532367957942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: factionundeadtitle_1
+      name: undead_1
       rect:
         serializedVersion: 2
         x: 141
-        y: 37
-        width: 169
-        height: 38
+        y: 35
+        width: 29
+        height: 43
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,8 +155,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0faee730a1999cce0800000000000000
-      internalID: -1384407073432868112
+      spriteID: bac7bc7b76ecaa0c0800000000000000
+      internalID: -4563608327526056789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: undead_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 35
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a3d627c9d459840800000000000000
+      internalID: 5230171876590697068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: undead_3
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 34
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2305934df69749db0800000000000000
+      internalID: -4786066982779137998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: undead_4
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 34
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f386fa2e9adb260800000000000000
+      internalID: 7115029777385799466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: undead_5
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 35
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc321a350630be50800000000000000
+      internalID: 6823012831543311579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: undead_6
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 34
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b5ef814369048a0800000000000000
+      internalID: -6322888726326387911
       vertices: []
       indices: 
       edges: []
@@ -160,8 +285,13 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      factionundeadtitle_0: -5510389731044026011
-      factionundeadtitle_1: -1384407073432868112
+      undead_0: -8730811532367957942
+      undead_1: -4563608327526056789
+      undead_2: 5230171876590697068
+      undead_3: -4786066982779137998
+      undead_4: 7115029777385799466
+      undead_5: 6823012831543311579
+      undead_6: -6322888726326387911
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

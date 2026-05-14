@@ -39,16 +39,6 @@
       "ability": null
     },
     {
-      "_idstr": "barclay_els",
-      "name": "Barclay Els",
-      "_id": 5,
-      "faction": "SC",
-      "unique": false,
-      "strength": 6,
-      "row": "close_range",
-      "ability": null
-    },
-    {
       "_idstr": "black_infantry_archer_2",
       "name": "Black Infantry Archer 2",
       "_id": 6,
@@ -97,16 +87,6 @@
       "strength": 8,
       "row": "siege",
       "ability": "tight_bond"
-    },
-    {
-      "_idstr": "ciaran_aep_easnillien",
-      "name": "Ciaran aep Easnillien",
-      "_id": 13,
-      "faction": "SC",
-      "unique": false,
-      "strength": 3,
-      "row": "close_range",
-      "ability": null
     },
     {
       "_idstr": "cirilla_fiona_elen_rianno_1",
@@ -159,16 +139,6 @@
       "ability": "commander_horn"
     },
     {
-      "_idstr": "dennis_cranmer",
-      "name": "Dennis Cranmer",
-      "_id": 23,
-      "faction": "SC",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "dethmold",
       "name": "Dethmold",
       "_id": 24,
@@ -176,26 +146,6 @@
       "unique": false,
       "strength": 6,
       "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "dol_blathanna_archer",
-      "name": "Dol Blathanna Archer",
-      "_id": 25,
-      "faction": "SC",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "dol_blathanna_scout_1",
-      "name": "Dol Blathanna Scout 1",
-      "_id": 26,
-      "faction": "SC",
-      "unique": false,
-      "strength": 6,
-      "row": "close_range",
       "ability": null
     },
     {
@@ -207,36 +157,6 @@
       "strength": 5,
       "row": "siege",
       "ability": "medic"
-    },
-    {
-      "_idstr": "dwarven_skirmisher_2",
-      "name": "Dwarven Skirmisher 2",
-      "_id": 29,
-      "faction": "SC",
-      "unique": false,
-      "strength": 3,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "eithne",
-      "name": "Eithne",
-      "_id": 31,
-      "faction": "SC",
-      "unique": true,
-      "strength": 10,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "elven_skirmisher_1",
-      "name": "Elven Skirmisher 1",
-      "_id": 32,
-      "faction": "SC",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
-      "ability": "muster"
     },
     {
       "_idstr": "emhyr_var_emreis_emperor_of_nilfgaard",
@@ -319,16 +239,6 @@
       "ability": "medic"
     },
     {
-      "_idstr": "filavandrel_aen_fidhail",
-      "name": "Filavandrel aen Fidhail",
-      "_id": 48,
-      "faction": "SC",
-      "unique": false,
-      "strength": 6,
-      "row": "close_range",
-      "ability": null
-    },
-    {
       "_idstr": "foltest_king_of_temeria",
       "name": "Foltest King of Temeria",
       "_id": 51,
@@ -379,56 +289,6 @@
       "ability": "leader"
     },
     {
-      "_idstr": "francesca_findabair_daisy_of_the_valle",
-      "name": "Francesca Findabair Daisy of The Valle",
-      "_id": 57,
-      "faction": "SC",
-      "unique": null,
-      "strength": null,
-      "row": "passive",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "francesca_findabair_hope_of_the_aen_seidhe",
-      "name": "Francesca Findabair Hope of the Aen Seidhe",
-      "_id": 58,
-      "faction": "SC",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "francesca_findabair_pureblood_elf",
-      "name": "Francesca Findabair Pureblood Elf",
-      "_id": 59,
-      "faction": "SC",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "francesca_findabair_queen_of_dol_blathanna",
-      "name": "Francesca Findabair Queen of Dol Blathanna",
-      "_id": 60,
-      "faction": "SC",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "francesca_findabair_the_beautiful",
-      "name": "Francesca Findabair the Beautiful",
-      "_id": 61,
-      "faction": "SC",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
       "_idstr": "fringilla_vigo",
       "name": "Fringilla Vigo",
       "_id": 63,
@@ -469,26 +329,6 @@
       "ability": null
     },
     {
-      "_idstr": "havekar_healer_3",
-      "name": "Havekar Healer 3",
-      "_id": 72,
-      "faction": "SC",
-      "unique": false,
-      "strength": 0,
-      "row": "range",
-      "ability": "medic"
-    },
-    {
-      "_idstr": "havekar_smuggler_1",
-      "name": "Havekar Smuggler 1",
-      "_id": 73,
-      "faction": "SC",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": "muster"
-    },
-    {
       "_idstr": "heavy_zerrikanian_fire_scorpion",
       "name": "Heavy Zerrikanian Fire Scorpion",
       "_id": 74,
@@ -496,16 +336,6 @@
       "unique": false,
       "strength": 10,
       "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "ida_emean_aep_sivney",
-      "name": "Ida Emean aep Sivney",
-      "_id": 76,
-      "faction": "SC",
-      "unique": false,
-      "strength": 6,
-      "row": "range",
       "ability": null
     },
     {
@@ -517,26 +347,6 @@
       "strength": 3,
       "row": "close",
       "ability": "tight_bond"
-    },
-    {
-      "_idstr": "iorveth",
-      "name": "Iorveth",
-      "_id": 79,
-      "faction": "SC",
-      "unique": true,
-      "strength": 10,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "isengrim_faolitarna",
-      "name": "Isengrim Faolitarna",
-      "_id": 80,
-      "faction": "SC",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": "morale_boost"
     },
     {
       "_idstr": "john_natalis",
@@ -579,16 +389,6 @@
       "ability": null
     },
     {
-      "_idstr": "mahakaman_defender_1",
-      "name": "Mahakaman Defender 1",
-      "_id": 87,
-      "faction": "SC",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "menno_coehoorn",
       "name": "Menno Coehoorn",
       "_id": 88,
@@ -597,16 +397,6 @@
       "strength": 10,
       "row": "close",
       "ability": "medic"
-    },
-    {
-      "_idstr": "milva",
-      "name": "Milva",
-      "_id": 89,
-      "faction": "SC",
-      "unique": false,
-      "strength": 10,
-      "row": "range",
-      "ability": "morale_boost"
     },
     {
       "_idstr": "morteisen",
@@ -729,16 +519,6 @@
       "ability": null
     },
     {
-      "_idstr": "riordain",
-      "name": "Riordain",
-      "_id": 104,
-      "faction": "SC",
-      "unique": false,
-      "strength": 1,
-      "row": "range",
-      "ability": null
-    },
-    {
       "_idstr": "rotten_mangonel",
       "name": "Rotten Mangonel",
       "_id": 105,
@@ -757,26 +537,6 @@
       "strength": 4,
       "row": "range",
       "ability": null
-    },
-    {
-      "_idstr": "saesenthessis",
-      "name": "Saesenthessis",
-      "_id": 107,
-      "faction": "SC",
-      "unique": true,
-      "strength": 10,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "schirru",
-      "name": "Schirru",
-      "_id": 108,
-      "faction": "SC",
-      "unique": false,
-      "strength": 8,
-      "row": "siege",
-      "ability": "scorch_siege"
     },
     {
       "_idstr": "shelden_skaggs",
@@ -899,16 +659,6 @@
       "ability": null
     },
     {
-      "_idstr": "toruviel",
-      "name": "Toruviel",
-      "_id": 122,
-      "faction": "SC",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
-      "ability": null
-    },
-    {
       "_idstr": "trebuchet_1",
       "name": "Trebuchet 1",
       "_id": 123,
@@ -996,36 +746,6 @@
       "unique": false,
       "strength": 2,
       "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "vrihedd_brigade_recruit",
-      "name": "Vrihedd Brigade Recruit",
-      "_id": 137,
-      "faction": "SC",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "vrihedd_brigade_veteran_1",
-      "name": "Vrihedd Brigade Veteran 1",
-      "_id": 138,
-      "faction": "SC",
-      "unique": false,
-      "strength": 5,
-      "row": "close_range",
-      "ability": null
-    },
-    {
-      "_idstr": "yaevinn",
-      "name": "Yaevinn",
-      "_id": 141,
-      "faction": "SC",
-      "unique": false,
-      "strength": 6,
-      "row": "close_range",
       "ability": null
     },
     {
@@ -1333,6 +1053,266 @@
       "name": "Guard of the Graves",
       "_id": 318,
       "faction": "UN",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "moonlight_matriarch",
+      "name": "Moonlight Matriarch",
+      "_id": 400,
+      "faction": "EL",
+      "unique": true,
+      "strength": 10,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "shadowblade_infiltrator",
+      "name": "Shadowblade Infiltrator",
+      "_id": 401,
+      "faction": "EL",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "sylvan_sharpshooter",
+      "name": "Sylvan Sharpshooter",
+      "_id": 402,
+      "faction": "EL",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "cervine_guardian",
+      "name": "Cervine Guardian",
+      "_id": 403,
+      "faction": "EL",
+      "unique": false,
+      "strength": 5,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "mirage_duelist",
+      "name": "Mirage Duelist",
+      "_id": 404,
+      "faction": "EL",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "grove_healer",
+      "name": "Grove Healer",
+      "_id": 405,
+      "faction": "EL",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "silent_observer",
+      "name": "Silent Observer",
+      "_id": 406,
+      "faction": "EL",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": "spy"
+    },
+    {
+      "_idstr": "rune_weaver",
+      "name": "Rune Weaver",
+      "_id": 407,
+      "faction": "EL",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "spectral_banshee",
+      "name": "Spectral Banshee",
+      "_id": 408,
+      "faction": "EL",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": "tight_bond"
+    },
+    {
+      "_idstr": "restless_revenant",
+      "name": "Restless Revenant",
+      "_id": 409,
+      "faction": "EL",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": "tight_bond"
+    },
+    {
+      "_idstr": "ruins_ghost",
+      "name": "Ruins Ghost",
+      "_id": 410,
+      "faction": "EL",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": "tight_bond"
+    },
+    {
+      "_idstr": "midnight_stalker",
+      "name": "Midnight Stalker",
+      "_id": 411,
+      "faction": "EL",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "greenwood_archdruid",
+      "name": "Greenwood Archdruid",
+      "_id": 412,
+      "faction": "EL",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "crystalline_overlord",
+      "name": "Crystalline Overlord",
+      "_id": 413,
+      "faction": "EL",
+      "unique": true,
+      "strength": 11,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "celestial_healer",
+      "name": "Celestial Healer",
+      "_id": 414,
+      "faction": "EL",
+      "unique": false,
+      "strength": 6,
+      "row": "range",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "mist_wraith",
+      "name": "Mist Wraith",
+      "_id": 415,
+      "faction": "EL",
+      "unique": false,
+      "strength": 7,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "ghost_king",
+      "name": "Ghost King",
+      "_id": 416,
+      "faction": "EL",
+      "unique": true,
+      "strength": 15,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "forest_berserker",
+      "name": "Forest Berserker",
+      "_id": 417,
+      "faction": "EL",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "queen_of_thorns",
+      "name": "Queen of Thorns",
+      "_id": 418,
+      "faction": "EL",
+      "unique": false,
+      "strength": 2,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "nightshade_assassin",
+      "name": "Nightshade Assassin",
+      "_id": 419,
+      "faction": "EL",
+      "unique": false,
+      "strength": 2,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "highland_sentry",
+      "name": "Highland Sentry",
+      "_id": 420,
+      "faction": "EL",
+      "unique": false,
+      "strength": 2,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "francesca_findabair_daisy_of_the_valle",
+      "name": "Francesca Findabair Daisy of The Valle",
+      "_id": 57,
+      "faction": "EL",
+      "unique": null,
+      "strength": null,
+      "row": "passive",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "francesca_findabair_hope_of_the_aen_seidhe",
+      "name": "Francesca Findabair Hope of the Aen Seidhe",
+      "_id": 58,
+      "faction": "EL",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "francesca_findabair_pureblood_elf",
+      "name": "Francesca Findabair Pureblood Elf",
+      "_id": 59,
+      "faction": "EL",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "francesca_findabair_queen_of_dol_blathanna",
+      "name": "Francesca Findabair Queen of Dol Blathanna",
+      "_id": 60,
+      "faction": "EL",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "francesca_findabair_the_beautiful",
+      "name": "Francesca Findabair the Beautiful",
+      "_id": 61,
+      "faction": "EL",
       "unique": null,
       "strength": null,
       "row": "active",

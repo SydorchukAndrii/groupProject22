@@ -65,7 +65,7 @@ public class SceneController : MonoBehaviour
         // Initialize AI
         AIManager = GetComponent<AIManager>();
 
-        // ---------- НОВИЙ КОД ДЛЯ ШІ ПОЧИНАЄТЬСЯ ТУТ ----------
+        // ---------- КОД ДЛЯ ШІ ПОЧИНАЄТЬСЯ ТУТ ----------
         string aiDecksFolder = Path.Combine(Application.streamingAssetsPath, "AI_Decks");
 
         if (Directory.Exists(aiDecksFolder))
@@ -107,7 +107,7 @@ public class SceneController : MonoBehaviour
                 Debug.Log("Player has skipped cards exchanging !");
                 PlayerInfo.CanExchange = false;
 
-                // --- ДОДАЄМО ЦЕЙ РЯДОК, ЩОБ ПРИХОВАТИ МЕНЮ ---
+                // --- РЯДОК, ЩОБ ПРИХОВАТИ МЕНЮ ---
                 if (Panel.activeSelf)
                     Panel.SetActive(false);
                 // ---------------------------------------------
@@ -617,12 +617,12 @@ public class SceneController : MonoBehaviour
         // --------------------------------------------
 
         //------------Scoia'tel: Player with this deck chooses who begins each round-------------//
-        if (PlayerInfo.Faction == "SC" && EnemyInfo.Faction != "SC")
+        if (PlayerInfo.Faction == "EL" && EnemyInfo.Faction != "EL")
         {
             // Show the turn picker
             TurnPicker.SetActive(true);
         }
-        else if (PlayerInfo.Faction != "SC" && EnemyInfo.Faction == "SC")
+        else if (PlayerInfo.Faction != "EL" && EnemyInfo.Faction == "EL")
         {
             // Enemy chooses who goes first
             StartCoroutine(PlayerTurn());
@@ -2628,25 +2628,6 @@ public class SceneController : MonoBehaviour
         //Debug.Log("Leader ability activated! ID: " + leader_id);
         switch (leader_id)
         {
-            //-------------Monsters: Eredin--------------//
-            case 40:
-                doubleSpies = true;
-                if (is_player_turn)
-                    StartCoroutine(EnemyTurn());
-                break;
-            case 41:
-                if (info.HandList.Count >= 2)
-                    info.CanDiscard = true;
-                break;
-            case 42:
-                PickWeatherCard("all", is_player_turn);
-                break;
-            case 43:
-                PickDiscardCard(is_player_turn);
-                break;
-            case 44:
-                PlaceCommanderHorn("close", is_player_turn);
-                break;
             //------------Nilfgaard: Emhyr-------------//
             case 33:
                 LookHandRandom(3, is_player_turn);
@@ -2675,7 +2656,7 @@ public class SceneController : MonoBehaviour
             case 55:
                 ScorchAbility("siege", is_player_turn);
                 break;
-            //---------Scoia'tel: Francesca--------------//
+            //---------Elves--------------//
             // 57 is passive (draw extra card at battle start)
             case 58:
                 OptimizeAgile(is_player_turn);

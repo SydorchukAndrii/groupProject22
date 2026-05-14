@@ -49,10 +49,10 @@ public class CollectionManager : MonoBehaviour
             //    case "NF":
             //        headerSnap.GoToPanel(1);
             //        break;
-            //    case "SC":
+            //    case "EL":
             //        headerSnap.GoToPanel(2);
             //        break;
-            //    case "M":
+            //    case "UN":
             //        headerSnap.GoToPanel(3);
             //        break;
             //}
@@ -262,7 +262,7 @@ public class CollectionManager : MonoBehaviour
                 Select(selectedTab);
                 break;
             case 2:
-                faction = "SC";
+                faction = "EL";
                 factionPerk.text = "Choose who begins each round";
                 Select(selectedTab);
                 break;
@@ -296,7 +296,7 @@ public class CollectionManager : MonoBehaviour
                 case "NF":
                     deckController.my_deck.Leader = 33;
                     break;
-                case "SC":
+                case "EL":
                     deckController.my_deck.Leader = 57;
                     break;
                 case "UN":

@@ -16,12 +16,12 @@ public class DeckController : MonoBehaviour
     public string currentDeckPath;
 
     // The deck folders path in the local disk
-    public List<string> DecksPath = new List<string>();// 0:NR | 1:NF | 2:SC | 3:M
+    public List<string> DecksPath = new List<string>();// 0:NR | 1:NF | 2:El | 3:UN
 
     // A list of deck paths for each faction
     public List<string> NRDecks;
     public List<string> NFDecks;
-    public List<string> SCDecks;
+    public List<string> ELDecks;
     public List<string> UNDecks;
 
     //[HideInInspector] // List of all cards (each card has unique stats)
@@ -36,7 +36,7 @@ public class DeckController : MonoBehaviour
         DecksPath = new List<string> {
         Path.Combine(deckDir, "NR"),
         Path.Combine(deckDir, "NF"),
-        Path.Combine(deckDir, "SC"),
+        Path.Combine(deckDir, "EL"),
         Path.Combine(deckDir, "UN") };
 
         // Get Player Deck
@@ -70,7 +70,7 @@ public class DeckController : MonoBehaviour
     {
         NRDecks.Clear();
         NFDecks.Clear();
-        SCDecks.Clear();
+        ELDecks.Clear();
         UNDecks.Clear();
 
         for (int i = 0; i < DecksPath.Count; i++) // For each faction
@@ -95,8 +95,8 @@ public class DeckController : MonoBehaviour
                         case 1: // NF
                             NFDecks.Add(filePath);
                             break;
-                        case 2: // SC
-                            SCDecks.Add(filePath);
+                        case 2: // EL
+                            ELDecks.Add(filePath);
                             break;
                         case 3: // UN
                             UNDecks.Add(filePath);
@@ -190,7 +190,7 @@ public class DeckController : MonoBehaviour
                         returned_list.Add(card);
                 }
                 break;
-            case "SC": // Returns all scoiatel Units
+            case "EL": // Returns all elves Units
                 foreach (Card card in cards_list)
                 {
                     if (row == "all")
@@ -203,7 +203,7 @@ public class DeckController : MonoBehaviour
                     else
                         isUnique = card.unique;
 
-                    if ((card.faction == "SC") && isRow && card.ability != "leader" && isUnique)
+                    if ((card.faction == "EL") && isRow && card.ability != "leader" && isUnique)
                         returned_list.Add(card);
                 }
                 break;
@@ -358,7 +358,7 @@ public class DeckController : MonoBehaviour
             case "NF":
                 newPath = Path.Combine(DecksPath[1], fileName);
                 break;
-            case "SC":
+            case "EL":
                 newPath = Path.Combine(DecksPath[2], fileName);
                 break;
             case "UN":
@@ -408,7 +408,7 @@ public class DeckController : MonoBehaviour
             case "NF":
                 newPath = DecksPath[1] + "/" + fileName;
                 break;
-            case "SC":
+            case "EL":
                 newPath = DecksPath[2] + "/" + fileName;
                 break;
             case "UN":
@@ -461,8 +461,8 @@ public class DeckController : MonoBehaviour
             case "NF":
                 filePath = NFDecks[index];
                 break;
-            case "SC":
-                filePath = SCDecks[index];
+            case "EL":
+                filePath = ELDecks[index];
                 break;
             case "UN":
                 filePath = UNDecks[index];

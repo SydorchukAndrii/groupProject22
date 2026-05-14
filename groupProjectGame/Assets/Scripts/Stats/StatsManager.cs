@@ -23,8 +23,8 @@ public class StatsManager : MonoBehaviour
                 deck_name = "Northern Realms";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[2];
                 break;
-            case "SC":
-                deck_name = "Scoia'tel";
+            case "EL":
+                deck_name = "Elves";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[3];
                 break;
             case "UN":
