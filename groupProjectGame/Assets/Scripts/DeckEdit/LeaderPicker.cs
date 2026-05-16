@@ -9,7 +9,7 @@ public class LeaderPicker : MonoBehaviour
     public DeckController deckController;
     public CollectionManager deckCollection;
 
-    public List<int> NRLeaders = new List<int> { 51, 52, 53, 54, 55};
+    public List<int> HULeaders = new List<int> { 51, 52, 53, 54, 55};
     public List<int> NFLeaders = new List<int> { 33, 34, 35, 36, 37};
     public List<int> ELLeaders = new List<int> { 57 ,58, 59 ,60 ,61};
     public List<int> UNLeaders = new List<int> { 315, 316, 317, 318 };
@@ -35,8 +35,8 @@ public class LeaderPicker : MonoBehaviour
     {
         switch (faction)
         {
-            case "NR":
-                CreateLeaders(NRLeaders);
+            case "HU":
+                CreateLeaders(HULeaders);
                 break;
             case "NF":
                 CreateLeaders(NFLeaders);

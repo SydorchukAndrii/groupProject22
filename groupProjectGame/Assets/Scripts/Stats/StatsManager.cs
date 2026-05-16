@@ -19,8 +19,8 @@ public class StatsManager : MonoBehaviour
                 deck_name = "Nilfgaard";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[1];
                 break;
-            case "NR":
-                deck_name = "Northern Realms";
+            case "HU":
+                deck_name = "Humans";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[2];
                 break;
             case "EL":
@@ -31,12 +31,6 @@ public class StatsManager : MonoBehaviour
                 deck_name = "Undead";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[0];
                 break;
-
-                //case "SK":
-                //    deck_name = "Skellige";
-                //    shield_faction = factionShields[4];
-                //    break;
-
         }
         transform.Find("TextInfo").Find("Deck").GetComponent<TextMeshProUGUI>().text = deck_name;
     }

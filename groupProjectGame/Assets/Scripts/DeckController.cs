@@ -19,7 +19,7 @@ public class DeckController : MonoBehaviour
     public List<string> DecksPath = new List<string>();// 0:NR | 1:NF | 2:El | 3:UN
 
     // A list of deck paths for each faction
-    public List<string> NRDecks;
+    public List<string> HUDecks;
     public List<string> NFDecks;
     public List<string> ELDecks;
     public List<string> UNDecks;
@@ -34,7 +34,7 @@ public class DeckController : MonoBehaviour
     {
         string deckDir = Path.Combine(Application.persistentDataPath, "Decks");
         DecksPath = new List<string> {
-        Path.Combine(deckDir, "NR"),
+        Path.Combine(deckDir, "HU"),
         Path.Combine(deckDir, "NF"),
         Path.Combine(deckDir, "EL"),
         Path.Combine(deckDir, "UN") };
@@ -68,7 +68,7 @@ public class DeckController : MonoBehaviour
     // TODO: Make sure to call every time a deck is added
     public void PopulateDeckAssets()
     {
-        NRDecks.Clear();
+        HUDecks.Clear();
         NFDecks.Clear();
         ELDecks.Clear();
         UNDecks.Clear();
@@ -89,8 +89,8 @@ public class DeckController : MonoBehaviour
                     string filePath = file.ToString();
                     switch (i)
                     {
-                        case 0: // NR
-                            NRDecks.Add(filePath);
+                        case 0: // HU
+                            HUDecks.Add(filePath);
                             break;
                         case 1: // NF
                             NFDecks.Add(filePath);
@@ -156,7 +156,7 @@ public class DeckController : MonoBehaviour
                         returned_list.Add(card);
                 }
                 break;
-            case "NR": // Return all Northern Realms Units
+            case "HU": // Return all Humans Units
                 foreach (Card card in cards_list)
                 {
                     if (row == "all")
@@ -169,7 +169,7 @@ public class DeckController : MonoBehaviour
                     else
                         isUnique = card.unique;
 
-                    if ((card.faction == "NR") && isRow && card.ability != "leader" && isUnique)
+                    if ((card.faction == "HU") && isRow && card.ability != "leader" && isUnique)
                         returned_list.Add(card);
                 }
                 break;
@@ -352,7 +352,7 @@ public class DeckController : MonoBehaviour
         string fileName = FormatDeckName(input.text) + ".json";
         switch (newDeck.Faction)
         {
-            case "NR":
+            case "HU":
                 newPath = Path.Combine(DecksPath[0], fileName);
                 break;
             case "NF":
@@ -402,7 +402,7 @@ public class DeckController : MonoBehaviour
         string fileName = FormatDeckName(input.text) + ".json";
         switch (my_deck.Faction)
         {
-            case "NR":
+            case "HU":
                 newPath = DecksPath[0] + "/" + fileName;
                 break;
             case "NF":
@@ -455,8 +455,8 @@ public class DeckController : MonoBehaviour
         string filePath;
         switch (my_deck.Faction)
         {
-            case "NR":
-                filePath = NRDecks[index];
+            case "HU":
+                filePath = HUDecks[index];
                 break;
             case "NF":
                 filePath = NFDecks[index];

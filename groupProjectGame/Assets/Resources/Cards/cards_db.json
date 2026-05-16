@@ -29,16 +29,6 @@
       "ability": null
     },
     {
-      "_idstr": "ballista_1",
-      "name": "Ballista 1",
-      "_id": 4,
-      "faction": "NR",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": null
-    },
-    {
       "_idstr": "black_infantry_archer_2",
       "name": "Black Infantry Archer 2",
       "_id": 6,
@@ -47,16 +37,6 @@
       "strength": 10,
       "row": "range",
       "ability": null
-    },
-    {
-      "_idstr": "blue_stripes_commando_3",
-      "name": "Blue Stripes Commando 3",
-      "_id": 7,
-      "faction": "NR",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "tight_bond"
     },
     {
       "_idstr": "cahir_mawr_dyffryn_aep_ceallach",
@@ -69,26 +49,6 @@
       "ability": null
     },
     {
-      "_idstr": "catapult_1",
-      "name": "Catapult 1",
-      "_id": 11,
-      "faction": "NR",
-      "unique": false,
-      "strength": 8,
-      "row": "siege",
-      "ability": "tight_bond"
-    },
-    {
-      "_idstr": "crinfrid_reavers_dragon_hunter_3",
-      "name": "Crinfrid Reavers Dragon Hunter 3",
-      "_id": 17,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "range",
-      "ability": "tight_bond"
-    },
-    {
       "_idstr": "cynthia",
       "name": "Cynthia",
       "_id": 21,
@@ -97,26 +57,6 @@
       "strength": 4,
       "row": "range",
       "ability": null
-    },
-    {
-      "_idstr": "dethmold",
-      "name": "Dethmold",
-      "_id": 24,
-      "faction": "NR",
-      "unique": false,
-      "strength": 6,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "dun_banner_medic",
-      "name": "Dun Banner Medic",
-      "_id": 28,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "siege",
-      "ability": "medic"
     },
     {
       "_idstr": "emhyr_var_emreis_emperor_of_nilfgaard",
@@ -169,16 +109,6 @@
       "ability": "leader"
     },
     {
-      "_idstr": "esterad_thyssen",
-      "name": "Esterad Thyssen",
-      "_id": 45,
-      "faction": "NR",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "etolian_auxiliary_archers_1",
       "name": "Etolian Auxiliary Archers 1",
       "_id": 46,
@@ -192,7 +122,7 @@
       "_idstr": "foltest_king_of_temeria",
       "name": "Foltest King of Temeria",
       "_id": 51,
-      "faction": "NR",
+      "faction": "HU",
       "unique": null,
       "strength": null,
       "row": "active",
@@ -202,7 +132,7 @@
       "_idstr": "foltest_lord_commander_of_the_north",
       "name": "Foltest Lord Commander of the North",
       "_id": 52,
-      "faction": "NR",
+      "faction": "HU",
       "unique": null,
       "strength": null,
       "row": "active",
@@ -212,7 +142,7 @@
       "_idstr": "foltest_son_of_medell",
       "name": "Foltest Son of Medell",
       "_id": 53,
-      "faction": "NR",
+      "faction": "HU",
       "unique": null,
       "strength": null,
       "row": "active",
@@ -222,7 +152,7 @@
       "_idstr": "foltest_the_siegemaster",
       "name": "Foltest the Siegemaster",
       "_id": 54,
-      "faction": "NR",
+      "faction": "HU",
       "unique": null,
       "strength": null,
       "row": "active",
@@ -232,7 +162,7 @@
       "_idstr": "foltest_the_steel_forged",
       "name": "Foltest the Steel-Forged",
       "_id": 55,
-      "faction": "NR",
+      "faction": "HU",
       "unique": null,
       "strength": null,
       "row": "active",
@@ -267,36 +197,6 @@
       "strength": 3,
       "row": "close",
       "ability": "tight_bond"
-    },
-    {
-      "_idstr": "john_natalis",
-      "name": "John Natalis",
-      "_id": 81,
-      "faction": "NR",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "kaedweni_siege_expert_3",
-      "name": "Kaedweni Siege Expert 3",
-      "_id": 82,
-      "faction": "NR",
-      "unique": false,
-      "strength": 1,
-      "row": "siege",
-      "ability": "morale_boost"
-    },
-    {
-      "_idstr": "keira_metz",
-      "name": "Keira Metz",
-      "_id": 84,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "range",
-      "ability": null
     },
     {
       "_idstr": "letho_of_gulet",
@@ -349,36 +249,6 @@
       "ability": "tight_bond"
     },
     {
-      "_idstr": "philippa_eilhart",
-      "name": "Philippa Eilhart",
-      "_id": 96,
-      "faction": "NR",
-      "unique": true,
-      "strength": 10,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "poor_fucking_infantry_1",
-      "name": "Poor Fucking Infantry 1",
-      "_id": 98,
-      "faction": "NR",
-      "unique": false,
-      "strength": 1,
-      "row": "close",
-      "ability": "tight_bond"
-    },
-    {
-      "_idstr": "prince_stennis",
-      "name": "Prince Stennis",
-      "_id": 99,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": "spy"
-    },
-    {
       "_idstr": "puttkammer",
       "name": "Puttkammer",
       "_id": 100,
@@ -395,16 +265,6 @@
       "faction": "NF",
       "unique": false,
       "strength": 4,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "redanian_foot_soldier_1",
-      "name": "Redanian Foot Soldier 1",
-      "_id": 102,
-      "faction": "NR",
-      "unique": false,
-      "strength": 1,
       "row": "close",
       "ability": null
     },
@@ -426,26 +286,6 @@
       "unique": false,
       "strength": 3,
       "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "sabrina_glevissig",
-      "name": "Sabrina Glevissig",
-      "_id": 106,
-      "faction": "NR",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "shelden_skaggs",
-      "name": "Shelden Skaggs",
-      "_id": 109,
-      "faction": "NR",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
       "ability": null
     },
     {
@@ -479,46 +319,6 @@
       "ability": "medic"
     },
     {
-      "_idstr": "siege_tower_2",
-      "name": "Siege Tower 2",
-      "_id": 113,
-      "faction": "NR",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "siegfried_of_denesle",
-      "name": "Siegfried of Denesle",
-      "_id": 114,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "sigismund_dijkstra",
-      "name": "Sigismund Dijkstra",
-      "_id": 115,
-      "faction": "NR",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "spy"
-    },
-    {
-      "_idstr": "sile_de_tansarville",
-      "name": "Sile de Tansarville",
-      "_id": 116,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "range",
-      "ability": null
-    },
-    {
       "_idstr": "stefan_skellen",
       "name": "Stefan Skellen",
       "_id": 117,
@@ -539,16 +339,6 @@
       "ability": null
     },
     {
-      "_idstr": "thaler",
-      "name": "Thaler",
-      "_id": 119,
-      "faction": "NR",
-      "unique": false,
-      "strength": 1,
-      "row": "siege",
-      "ability": "spy"
-    },
-    {
       "_idstr": "tibor_eggebracht",
       "name": "Tibor Eggebracht",
       "_id": 120,
@@ -556,16 +346,6 @@
       "unique": true,
       "strength": 10,
       "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "trebuchet_1",
-      "name": "Trebuchet 1",
-      "_id": 123,
-      "faction": "NR",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
       "ability": null
     },
     {
@@ -589,40 +369,10 @@
       "ability": "spy"
     },
     {
-      "_idstr": "vernon_roche",
-      "name": "Vernon Roche",
-      "_id": 132,
-      "faction": "NR",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "ves",
-      "name": "Ves",
-      "_id": 133,
-      "faction": "NR",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "vreemde",
       "name": "Vreemde",
       "_id": 136,
       "faction": "NF",
-      "unique": false,
-      "strength": 2,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "yarpen_zigrin",
-      "name": "Yarpen Zigrin",
-      "_id": 142,
-      "faction": "NR",
       "unique": false,
       "strength": 2,
       "row": "close",
@@ -1265,6 +1015,216 @@
       "faction": "N",
       "unique": false,
       "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "katarina_of_the_white_tower",
+      "name": "Katarina of the White Tower",
+      "_id": 500,
+      "faction": "HU",
+      "unique": true,
+      "strength": 10,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "bors_the_bear_hunter",
+      "name": "Bors the Bear Hunter",
+      "_id": 501,
+      "faction": "HU",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "kira_night_shadow",
+      "name": "Kira Night Shadow",
+      "_id": 502,
+      "faction": "HU",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "captain_wolf",
+      "name": "Captain Wolf",
+      "_id": 503,
+      "faction": "HU",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "furman",
+      "name": "Furman",
+      "_id": 504,
+      "faction": "HU",
+      "unique": false,
+      "strength": 7,
+      "row": "close",
+      "ability": "spy"
+    },
+    {
+      "_idstr": "forest_tracker",
+      "name": "Forest Tracker",
+      "_id": 505,
+      "faction": "HU",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "guard_of_the_wolf_guard",
+      "name": "Guard of the Wolf Guard",
+      "_id": 506,
+      "faction": "HU",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "the_witch_zlatoslava",
+      "name": "The Witch Zlatoslava",
+      "_id": 507,
+      "faction": "HU",
+      "unique": false,
+      "strength": 6,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "the_royal_executioner",
+      "name": "The Royal Executioner",
+      "_id": 508,
+      "faction": "HU",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": "spy"
+    },
+    {
+      "_idstr": "grandmagir_sebastian",
+      "name": "Grandmagir Sebastian",
+      "_id": 509,
+      "faction": "HU",
+      "unique": true,
+      "strength": 11,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "voivode_bronislaw",
+      "name": "Voivode Bronislaw",
+      "_id": 510,
+      "faction": "HU",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": "morale_boost"
+    },
+    {
+      "_idstr": "archbishop_lawrence",
+      "name": "Archbishop Lawrence",
+      "_id": 511,
+      "faction": "HU",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "master_alchemist",
+      "name": "Master Alchemist",
+      "_id": 512,
+      "faction": "HU",
+      "unique": false,
+      "strength": 5,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "guard_of_the_golden_citadel",
+      "name": "Guard of the Golden Citadel",
+      "_id": 513,
+      "faction": "HU",
+      "unique": false,
+      "strength": 7,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "sergeant_drago",
+      "name": "Sergeant Drago",
+      "_id": 514,
+      "faction": "HU",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "crown_bearer",
+      "name": "Crown Bearer",
+      "_id": 515,
+      "faction": "HU",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "bogdan_the_forest_wolf",
+      "name": "Bogdan the Forest Wolf",
+      "_id": 516,
+      "faction": "HU",
+      "unique": false,
+      "strength": 5,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "royal_engineer",
+      "name": "Royal Engineer",
+      "_id": 517,
+      "faction": "HU",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "mordred_the_cursed_knight",
+      "name": "Mordred, the Cursed Knight",
+      "_id": 518,
+      "faction": "HU",
+      "unique": true,
+      "strength": 15,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_vanguard_rider",
+      "name": "The Vanguard Rider",
+      "_id": 519,
+      "faction": "HU",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": "tight_bond"
+    },
+    {
+      "_idstr": "the_young_squire",
+      "name": "The Young Squire",
+      "_id": 520,
+      "faction": "HU",
+      "unique": false,
+      "strength": 3,
       "row": "close",
       "ability": null
     }

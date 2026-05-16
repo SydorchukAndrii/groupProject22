@@ -19,7 +19,7 @@ public class CollectionManager : MonoBehaviour
     public GameObject cardDetails;
 
     public int selectedTab;
-    public string faction = "NR";
+    public string faction = "HU";
     public TextMeshProUGUI factionPerk;
 
     public List<Image> currentSprites;
@@ -40,22 +40,6 @@ public class CollectionManager : MonoBehaviour
         if (transform.CompareTag("Player"))
         {
             LoadFromDeck();
-            // Switch to the panel of the selected deck (first time only)
-            //switch (deckController.my_deck.Faction)
-            //{
-            //    case "NR":
-            //        headerSnap.GoToPanel(0);
-            //        break;
-            //    case "NF":
-            //        headerSnap.GoToPanel(1);
-            //        break;
-            //    case "EL":
-            //        headerSnap.GoToPanel(2);
-            //        break;
-            //    case "UN":
-            //        headerSnap.GoToPanel(3);
-            //        break;
-            //}
         }
         else
             CardsToDisplay = deckController.allCards;
@@ -252,7 +236,7 @@ public class CollectionManager : MonoBehaviour
         switch (headerSnap.CurrentPanel)
         {
             case 0:
-                faction = "NR";
+                faction = "HU";
                 factionPerk.text = "Draw a card from your deck whenever you win a round";
                 Select(selectedTab);
                 break;
@@ -290,7 +274,7 @@ public class CollectionManager : MonoBehaviour
             // Change the leader to the default of each faction
             switch (faction)
             {
-                case "NR":
+                case "HU":
                     deckController.my_deck.Leader = 51;
                     break;
                 case "NF":

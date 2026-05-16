@@ -59,8 +59,8 @@ public class MiddleManager : MonoBehaviour
 
         switch (deckController.my_deck.Faction)
         {
-            case "NR":
-                deck_paths_list = deckController.NRDecks;
+            case "HU":
+                deck_paths_list = deckController.HUDecks;
                 break;
             case "NF":
                 deck_paths_list = deckController.NFDecks;
@@ -72,7 +72,7 @@ public class MiddleManager : MonoBehaviour
                 deck_paths_list = deckController.UNDecks;
                 break;
             default:
-                deck_paths_list = deckController.NRDecks;
+                deck_paths_list = deckController.HUDecks;
                 break;
         }
 

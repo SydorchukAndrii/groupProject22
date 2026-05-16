@@ -326,7 +326,7 @@ public class SceneController : MonoBehaviour
                 for (int i = 0; i < info.CloseList.Count; i++)
                 {
                     int card_id = info.CloseList[i];
-                    if (info.Faction == "M" && !recovered)
+                    if (info.Faction == "UN" && !recovered)
                     {
                         if (random_unit == card_id)
                         {
@@ -345,7 +345,7 @@ public class SceneController : MonoBehaviour
                     int card_id = info.RangeList[i];
                     if (card_id == 16)
                         there_is_cow = true;
-                    if (info.Faction == "M" && !recovered)
+                    if (info.Faction == "UN" && !recovered)
                     {
                         if (random_unit == card_id)
                         {
@@ -362,7 +362,7 @@ public class SceneController : MonoBehaviour
                 for (int i = 0; i < info.SiegeList.Count; i++)
                 {
                     int card_id = info.SiegeList[i];
-                    if (info.Faction == "M" && !recovered)
+                    if (info.Faction == "UN" && !recovered)
                     {
                         if (random_unit == card_id)
                         {
@@ -449,11 +449,11 @@ public class SceneController : MonoBehaviour
                 Debug.Log("Draw");
                 break;
             case "player":
-                if (PlayerInfo.Faction == "NR")
+                if (PlayerInfo.Faction == "HU")
                     DrawCards(1, PlayerInfo.DeckList, PlayerInfo.HandList, PlayerInfo.DeckBSprite, true);
                 break;
             case "enemy":
-                if (EnemyInfo.Faction == "NR")
+                if (EnemyInfo.Faction == "HU")
                     DrawCards(1, EnemyInfo.DeckList, EnemyInfo.HandList, EnemyInfo.DeckBSprite, true);
                 break;
             default:
@@ -777,7 +777,7 @@ public class SceneController : MonoBehaviour
                     WeatherField.GetComponent<WeatherManager>().isWeatherCard = true;
                 }
                 break;
-            default: // other than Special, "NR", "NF"... meaning a unit card
+            default: // other than Special, "HU", "NF"... meaning a unit card
                 if (card_stats.ability == "spy")
                 {
                     // Spy, highlight opponent object instead !
@@ -1094,7 +1094,7 @@ public class SceneController : MonoBehaviour
         //
         //Deck deck = new Deck
         //{
-        //    Faction = "NR",
+        //    Faction = "HU",
         //    Name = "My Best Deck",
         //    Cards = { 1, 2, 3, 4 } (card ids)
         //};
