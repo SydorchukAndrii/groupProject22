@@ -59,16 +59,6 @@
       "ability": "tight_bond"
     },
     {
-      "_idstr": "bovine_defense_force",
-      "name": "Bovine Defense Force",
-      "_id": 9,
-      "faction": "N",
-      "unique": false,
-      "strength": 8,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "cahir_mawr_dyffryn_aep_ceallach",
       "name": "Cahir Mawr Dyffryn aep Ceallach",
       "_id": 10,
@@ -89,26 +79,6 @@
       "ability": "tight_bond"
     },
     {
-      "_idstr": "cirilla_fiona_elen_rianno_1",
-      "name": "Cirilla Fiona Elen Rianno 1",
-      "_id": 14,
-      "faction": "N",
-      "unique": true,
-      "strength": 15,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "cow",
-      "name": "Cow",
-      "_id": 16,
-      "faction": "N",
-      "unique": false,
-      "strength": 0,
-      "row": "range",
-      "ability": null
-    },
-    {
       "_idstr": "crinfrid_reavers_dragon_hunter_3",
       "name": "Crinfrid Reavers Dragon Hunter 3",
       "_id": 17,
@@ -127,16 +97,6 @@
       "strength": 4,
       "row": "range",
       "ability": null
-    },
-    {
-      "_idstr": "dandelion_1",
-      "name": "Dandelion 1",
-      "_id": 22,
-      "faction": "N",
-      "unique": false,
-      "strength": 2,
-      "row": "close",
-      "ability": "commander_horn"
     },
     {
       "_idstr": "dethmold",
@@ -207,16 +167,6 @@
       "strength": null,
       "row": "passive",
       "ability": "leader"
-    },
-    {
-      "_idstr": "emiel_regis_rohellec_terzieff_1",
-      "name": "Emiel Regis Rohellec Terzieff 1",
-      "_id": 38,
-      "faction": "N",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": null
     },
     {
       "_idstr": "esterad_thyssen",
@@ -296,36 +246,6 @@
       "unique": false,
       "strength": 6,
       "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "gaunter_odimm",
-      "name": "Gaunter ODimm",
-      "_id": 65,
-      "faction": "N",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "gaunter_odimm_darkness_1",
-      "name": "Gaunter ODimm Darkness 1",
-      "_id": 66,
-      "faction": "N",
-      "unique": false,
-      "strength": 2,
-      "row": "siege",
-      "ability": "muster"
-    },
-    {
-      "_idstr": "geralt_of_rivia_1",
-      "name": "Geralt of Rivia 1",
-      "_id": 67,
-      "faction": "N",
-      "unique": true,
-      "strength": 15,
-      "row": "close",
       "ability": null
     },
     {
@@ -419,16 +339,6 @@
       "ability": null
     },
     {
-      "_idstr": "mysterious_elf_1",
-      "name": "Mysterious Elf 1",
-      "_id": 92,
-      "faction": "N",
-      "unique": true,
-      "strength": 0,
-      "row": "close",
-      "ability": "spy"
-    },
-    {
       "_idstr": "nausicaa_cavalry_rider_2",
       "name": "Nausicaa Cavalry Rider 2",
       "_id": 93,
@@ -437,16 +347,6 @@
       "strength": 2,
       "row": "close",
       "ability": "tight_bond"
-    },
-    {
-      "_idstr": "olgierd_von_everec",
-      "name": "Olgierd von Everec",
-      "_id": 95,
-      "faction": "N",
-      "unique": false,
-      "strength": 6,
-      "row": "close_range",
-      "ability": "morale_boost"
     },
     {
       "_idstr": "philippa_eilhart",
@@ -669,16 +569,6 @@
       "ability": null
     },
     {
-      "_idstr": "triss_merigold_1",
-      "name": "Triss Merigold 1",
-      "_id": 124,
-      "faction": "N",
-      "unique": true,
-      "strength": 7,
-      "row": "close",
-      "ability": null
-    },
-    {
       "_idstr": "vanhemar",
       "name": "Vanhemar",
       "_id": 130,
@@ -719,26 +609,6 @@
       "ability": null
     },
     {
-      "_idstr": "vesemir_1",
-      "name": "Vesemir 1",
-      "_id": 134,
-      "faction": "N",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "villentretenmerth_1",
-      "name": "Villentretenmerth 1",
-      "_id": 135,
-      "faction": "N",
-      "unique": false,
-      "strength": 7,
-      "row": "close",
-      "ability": "scorch_close"
-    },
-    {
       "_idstr": "vreemde",
       "name": "Vreemde",
       "_id": 136,
@@ -759,16 +629,6 @@
       "ability": null
     },
     {
-      "_idstr": "yennefer_of_vengerberg_1",
-      "name": "Yennefer of Vengerberg 1",
-      "_id": 143,
-      "faction": "N",
-      "unique": true,
-      "strength": 7,
-      "row": "range",
-      "ability": "medic"
-    },
-    {
       "_idstr": "young_emissary_1",
       "name": "Young Emissary 1",
       "_id": 144,
@@ -786,16 +646,6 @@
       "unique": false,
       "strength": 5,
       "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "zoltan_chivay_1",
-      "name": "Zoltan Chivay 1",
-      "_id": 146,
-      "faction": "N",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
       "ability": null
     },
     {
@@ -1317,6 +1167,106 @@
       "strength": null,
       "row": "active",
       "ability": "leader"
+    },
+    {
+      "_idstr": "aurok_the_ancient_dragon",
+      "name": "Aurok, the Ancient Dragon",
+      "_id": 1001,
+      "faction": "N",
+      "unique": true,
+      "strength": 15,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "silas_the_wandering_mage",
+      "name": "Silas, the Wandering Mage",
+      "_id": 1002,
+      "faction": "N",
+      "unique": true,
+      "strength": 15,
+      "row": "siege",
+      "ability": null
+    },
+    {
+      "_idstr": "elara_priestess_of_light",
+      "name": "Elara, Priestess of Light",
+      "_id": 1003,
+      "faction": "N",
+      "unique": true,
+      "strength": 7,
+      "row": "siege",
+      "ability": "medic"
+    },
+    {
+      "_idstr": "stone_golem",
+      "name": "Stone Golem",
+      "_id": 1004,
+      "faction": "N",
+      "unique": true,
+      "strength": 7,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_shadow_merchant",
+      "name": "The Shadow Merchant",
+      "_id": 1005,
+      "faction": "N",
+      "unique": true,
+      "strength": 0,
+      "row": "close",
+      "ability": "spy"
+    },
+    {
+      "_idstr": "bounty_hunter",
+      "name": "Bounty Hunter",
+      "_id": 1006,
+      "faction": "N",
+      "unique": false,
+      "strength": 7,
+      "row": "close",
+      "ability": "scorch_close"
+    },
+    {
+      "_idstr": "the_blind_minstrel",
+      "name": "The Blind Minstrel",
+      "_id": 1007,
+      "faction": "N",
+      "unique": false,
+      "strength": 2,
+      "row": "close",
+      "ability": "morale_boost"
+    },
+    {
+      "_idstr": "the_free_swordsman",
+      "name": "The Free Swordsman",
+      "_id": 1008,
+      "faction": "N",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "mountain_troll",
+      "name": "Mountain Troll",
+      "_id": 1009,
+      "faction": "N",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_feral_wolf",
+      "name": "The Feral Wolf",
+      "_id": 1010,
+      "faction": "N",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
     }
   ]
 }

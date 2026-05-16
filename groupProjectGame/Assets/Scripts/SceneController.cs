@@ -3014,11 +3014,14 @@ public class SceneController : MonoBehaviour
 
     public IEnumerator MoveToPreview(GameObject cardGO, Transform targetPos)
     {
-        float duration = 0.5f; // Час польоту в прев'ю
+        float duration = 0.4f; // Швидкість польоту до хавера
         float elapsed = 0f;
         Vector3 startPos = cardGO.transform.position;
         Vector3 startScale = cardGO.transform.localScale;
-        Vector3 targetScale = new Vector3(1.3f, 1.3f, 1.3f); // Збільшуємо
+
+        // ЗБІЛЬШУЄМО КАРТУ (щоб вона стала такого ж розміру, як арт у хавері)
+        // Підбери ці цифри, щоб розмір карти точно збігався з розміром панелі праворуч
+        Vector3 targetScale = new Vector3(2.2f, 2.2f, 2.2f);
 
         while (elapsed < duration)
         {
@@ -3029,6 +3032,7 @@ public class SceneController : MonoBehaviour
             yield return null;
         }
         cardGO.transform.position = targetPos.position;
+        cardGO.transform.localScale = targetScale; // Фіксуємо великий розмір
     }
 
     public IEnumerator MoveToRow(GameObject cardGO, Transform targetRow)

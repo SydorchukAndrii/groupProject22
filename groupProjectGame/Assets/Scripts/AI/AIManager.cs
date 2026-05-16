@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using static SceneController;
 
 public class AIManager : MonoBehaviour
@@ -390,6 +391,7 @@ public class AIManager : MonoBehaviour
     }
     private IEnumerator AIPlaySequence(int cardId, string card_row)
     {
+        // 1. Налаштовуємо карту
         controller.EnemyInfo.HandList.Remove(cardId);
         controller.SetHandObject(controller.EnemyInfo.HandList, false);
 
@@ -408,34 +410,43 @@ public class AIManager : MonoBehaviour
 
         instantiatedCard.tag = "Enemy";
 
-        // --- ВИПРАВЛЕННЯ ТУТ ---
-        // 1. Замість Temp, робимо карту дочірньою до Canvas (enemyPreviewPos має бути в Canvas)
+        // Фіксимо Canvas для хавера
+        CardHover hoverScript = instantiatedCard.GetComponent<CardHover>();
+        if (hoverScript != null)
+        {
+            Canvas mainCanvas = FindObjectOfType<Canvas>();
+            if (mainCanvas != null) hoverScript.Canvas = mainCanvas.gameObject;
+            hoverScript.isHoverable = true;
+        }
+
+        // 2. Ставимо на старт (колода)
         instantiatedCard.transform.SetParent(controller.enemyPreviewPos, false);
-
-        // 2. Ставимо її початкову позицію на Колоду Ворога!
         instantiatedCard.transform.position = controller.EnemyField.transform.Find("Deck").position;
-        // -----------------------
 
+        // 3. АНІМАЦІЯ №1: Летимо в зону хавера і ПЛАВНО ЗБІЛЬШУЄМОСЯ
         if (controller.enemyPreviewPos != null)
         {
-            if (controller.Panel.GetComponent<PanelManager>() != null)
-                controller.Panel.GetComponent<PanelManager>().ShowAbilityDescription(card.ability);
-
             yield return StartCoroutine(controller.MoveToPreview(instantiatedCard, controller.enemyPreviewPos));
         }
 
-        yield return new WaitForSeconds(1.5f);
+        // 4. ТРАНСФОРМАЦІЯ: Тільки коли долетіли і виросли — вмикаємо хавер!
+        // Карта вже велика, і тут поверх неї плавно з'являться тексти/здібності
+        instantiatedCard.SendMessage("OnHoverEnter", SendMessageOptions.DontRequireReceiver);
 
-        if (controller.Panel.GetComponent<PanelManager>() != null)
-            controller.Panel.GetComponent<PanelManager>().HideAbilityDescription();
+        // 5. ПАУЗА: Милуємося картою
+        yield return new WaitForSeconds(2.0f);
 
+        // 6. ЗВОРОТНА ТРАНСФОРМАЦІЯ: Вимикаємо тексти/здібності (хавер зникає)
+        instantiatedCard.SendMessage("OnHoverExit", SendMessageOptions.DontRequireReceiver);
+
+        // 7. АНІМАЦІЯ №2: Летимо на стіл і ПЛАВНО ЗМЕНШУЄМОСЯ (це вже робить MoveToRow)
         GameObject cardRowGO = GetCardRowGO(card_row);
-
         if (cardRowGO != null)
         {
             yield return StartCoroutine(controller.MoveToRow(instantiatedCard, cardRowGO.transform));
         }
 
+        // 8. Розміщення
         controller.DirectlyPlaceCard(instantiatedCard, cardRowGO, false);
     }
 
