@@ -15,8 +15,8 @@ public class StatsManager : MonoBehaviour
     {
         switch (deck_name)
         {
-            case "NF":
-                deck_name = "Nilfgaard";
+            case "OR":
+                deck_name = "Orcs";
                 transform.Find("Avatar").Find("faction").GetComponent<Image>().sprite = factionShields[1];
                 break;
             case "HU":

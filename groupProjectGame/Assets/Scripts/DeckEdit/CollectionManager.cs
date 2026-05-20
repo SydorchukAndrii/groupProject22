@@ -241,7 +241,7 @@ public class CollectionManager : MonoBehaviour
                 Select(selectedTab);
                 break;
             case 1:
-                faction = "NF";
+                faction = "OR";
                 factionPerk.text = "Automatically win the round that ends in a draw";
                 Select(selectedTab);
                 break;
@@ -277,8 +277,8 @@ public class CollectionManager : MonoBehaviour
                 case "HU":
                     deckController.my_deck.Leader = 51;
                     break;
-                case "NF":
-                    deckController.my_deck.Leader = 33;
+                case "OR":
+                    deckController.my_deck.Leader = 620;
                     break;
                 case "EL":
                     deckController.my_deck.Leader = 57;

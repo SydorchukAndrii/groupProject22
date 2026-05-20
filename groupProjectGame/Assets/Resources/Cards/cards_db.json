@@ -9,116 +9,6 @@
   ],
   "Cards": [
     {
-      "_idstr": "albrich",
-      "name": "Albrich",
-      "_id": 0,
-      "faction": "NF",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "assire_var_anahid",
-      "name": "Assire var Anahid",
-      "_id": 3,
-      "faction": "NF",
-      "unique": false,
-      "strength": 6,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "black_infantry_archer_2",
-      "name": "Black Infantry Archer 2",
-      "_id": 6,
-      "faction": "NF",
-      "unique": false,
-      "strength": 10,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "cahir_mawr_dyffryn_aep_ceallach",
-      "name": "Cahir Mawr Dyffryn aep Ceallach",
-      "_id": 10,
-      "faction": "NF",
-      "unique": false,
-      "strength": 6,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "cynthia",
-      "name": "Cynthia",
-      "_id": 21,
-      "faction": "NF",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "emhyr_var_emreis_emperor_of_nilfgaard",
-      "name": "Emhyr var Emreis Emperor of Nilfgaard",
-      "_id": 33,
-      "faction": "NF",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "emhyr_var_emreis_his_imperial_majesty",
-      "name": "Emhyr var Emreis His Imperial Majesty",
-      "_id": 34,
-      "faction": "NF",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "emhyr_var_emreis_invader_of_the_north",
-      "name": "Emhyr var Emreis Invader of The North",
-      "_id": 35,
-      "faction": "NF",
-      "unique": null,
-      "strength": null,
-      "row": "passive",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "emhyr_var_emreis_the_relentless",
-      "name": "Emhyr var Emreis the Relentless",
-      "_id": 36,
-      "faction": "NF",
-      "unique": null,
-      "strength": null,
-      "row": "active",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "emhyr_var_emreis_the_white_flame",
-      "name": "Emhyr var Emreis the White Flame",
-      "_id": 37,
-      "faction": "NF",
-      "unique": null,
-      "strength": null,
-      "row": "passive",
-      "ability": "leader"
-    },
-    {
-      "_idstr": "etolian_auxiliary_archers_1",
-      "name": "Etolian Auxiliary Archers 1",
-      "_id": 46,
-      "faction": "NF",
-      "unique": false,
-      "strength": 1,
-      "row": "range",
-      "ability": "medic"
-    },
-    {
       "_idstr": "foltest_king_of_temeria",
       "name": "Foltest King of Temeria",
       "_id": 51,
@@ -167,236 +57,6 @@
       "strength": null,
       "row": "active",
       "ability": "leader"
-    },
-    {
-      "_idstr": "fringilla_vigo",
-      "name": "Fringilla Vigo",
-      "_id": 63,
-      "faction": "NF",
-      "unique": false,
-      "strength": 6,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "heavy_zerrikanian_fire_scorpion",
-      "name": "Heavy Zerrikanian Fire Scorpion",
-      "_id": 74,
-      "faction": "NF",
-      "unique": false,
-      "strength": 10,
-      "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "impera_brigade_guard_3",
-      "name": "Impera Brigade Guard 3",
-      "_id": 78,
-      "faction": "NF",
-      "unique": false,
-      "strength": 3,
-      "row": "close",
-      "ability": "tight_bond"
-    },
-    {
-      "_idstr": "letho_of_gulet",
-      "name": "Letho of Gulet",
-      "_id": 86,
-      "faction": "NF",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "menno_coehoorn",
-      "name": "Menno Coehoorn",
-      "_id": 88,
-      "faction": "NF",
-      "unique": true,
-      "strength": 10,
-      "row": "close",
-      "ability": "medic"
-    },
-    {
-      "_idstr": "morteisen",
-      "name": "Morteisen",
-      "_id": 90,
-      "faction": "NF",
-      "unique": false,
-      "strength": 3,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "morvran_voorhis",
-      "name": "Morvran Voorhis",
-      "_id": 91,
-      "faction": "NF",
-      "unique": true,
-      "strength": 10,
-      "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "nausicaa_cavalry_rider_2",
-      "name": "Nausicaa Cavalry Rider 2",
-      "_id": 93,
-      "faction": "NF",
-      "unique": false,
-      "strength": 2,
-      "row": "close",
-      "ability": "tight_bond"
-    },
-    {
-      "_idstr": "puttkammer",
-      "name": "Puttkammer",
-      "_id": 100,
-      "faction": "NF",
-      "unique": false,
-      "strength": 3,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "rainfarn",
-      "name": "Rainfarn",
-      "_id": 101,
-      "faction": "NF",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "renuald_aep_matsen",
-      "name": "Renuald aep Matsen",
-      "_id": 103,
-      "faction": "NF",
-      "unique": false,
-      "strength": 5,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "rotten_mangonel",
-      "name": "Rotten Mangonel",
-      "_id": 105,
-      "faction": "NF",
-      "unique": false,
-      "strength": 3,
-      "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "shilard_fitz_oesterlen",
-      "name": "Shilard Fitz-Oesterlen",
-      "_id": 110,
-      "faction": "NF",
-      "unique": false,
-      "strength": 7,
-      "row": "close",
-      "ability": "spy"
-    },
-    {
-      "_idstr": "siege_engineer",
-      "name": "Siege Engineer",
-      "_id": 111,
-      "faction": "NF",
-      "unique": false,
-      "strength": 6,
-      "row": "siege",
-      "ability": null
-    },
-    {
-      "_idstr": "siege_technician",
-      "name": "Siege Technician",
-      "_id": 112,
-      "faction": "NF",
-      "unique": false,
-      "strength": 0,
-      "row": "siege",
-      "ability": "medic"
-    },
-    {
-      "_idstr": "stefan_skellen",
-      "name": "Stefan Skellen",
-      "_id": 117,
-      "faction": "NF",
-      "unique": false,
-      "strength": 9,
-      "row": "close",
-      "ability": "spy"
-    },
-    {
-      "_idstr": "sweers",
-      "name": "Sweers",
-      "_id": 118,
-      "faction": "NF",
-      "unique": false,
-      "strength": 2,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "tibor_eggebracht",
-      "name": "Tibor Eggebracht",
-      "_id": 120,
-      "faction": "NF",
-      "unique": true,
-      "strength": 10,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "vanhemar",
-      "name": "Vanhemar",
-      "_id": 130,
-      "faction": "NF",
-      "unique": false,
-      "strength": 4,
-      "row": "range",
-      "ability": null
-    },
-    {
-      "_idstr": "vattier_de_rideaux",
-      "name": "Vattier de Rideaux",
-      "_id": 131,
-      "faction": "NF",
-      "unique": false,
-      "strength": 4,
-      "row": "close",
-      "ability": "spy"
-    },
-    {
-      "_idstr": "vreemde",
-      "name": "Vreemde",
-      "_id": 136,
-      "faction": "NF",
-      "unique": false,
-      "strength": 2,
-      "row": "close",
-      "ability": null
-    },
-    {
-      "_idstr": "young_emissary_1",
-      "name": "Young Emissary 1",
-      "_id": 144,
-      "faction": "NF",
-      "unique": false,
-      "strength": 5,
-      "row": "close",
-      "ability": "tight_bond"
-    },
-    {
-      "_idstr": "zerrikanian_fire_scorpion",
-      "name": "Zerrikanian Fire Scorpion",
-      "_id": 145,
-      "faction": "NF",
-      "unique": false,
-      "strength": 5,
-      "row": "siege",
-      "ability": null
     },
     {
       "_idstr": "biting_frost",
@@ -1227,6 +887,236 @@
       "strength": 3,
       "row": "close",
       "ability": null
+    },
+    {
+      "_idstr": "the_bloodbound_warlord",
+      "name": "The Bloodbound Warlord",
+      "_id": 600,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "frost_soul_berserker",
+      "name": "Frost-Soul Berserker",
+      "_id": 601,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "the_void_touched_shadow",
+      "name": "The Void-Touched Shadow",
+      "_id": 602,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "the_iron_bearded_veteran",
+      "name": "The Iron-Bearded Veteran",
+      "_id": 603,
+      "faction": "OR",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "ancient_spirit_shaman",
+      "name": "Ancient Spirit Shaman",
+      "_id": 604,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "bear_heart_vanguard",
+      "name": "Bear-Heart Vanguard",
+      "_id": 605,
+      "faction": "OR",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "bone_clad_bonebreaker",
+      "name": "Bone-Clad Bonebreaker",
+      "_id": 606,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "arena_champion",
+      "name": "Arena Champion",
+      "_id": 607,
+      "faction": "OR",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_great_clan_warchief",
+      "name": "The Great Clan Warchief",
+      "_id": 608,
+      "faction": "OR",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "frost_eye_huntress",
+      "name": "Frost-Eye Huntress",
+      "_id": 609,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_master_artificer",
+      "name": "The Master Artificer",
+      "_id": 610,
+      "faction": "OR",
+      "unique": false,
+      "strength": 3,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "forest_scout",
+      "name": "Forest Scout",
+      "_id": 611,
+      "faction": "OR",
+      "unique": false,
+      "strength": 5,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "heavy_vanguard_commander",
+      "name": "Heavy Vanguard Commander",
+      "_id": 612,
+      "faction": "OR",
+      "unique": true,
+      "strength": 10,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_blood_crazed_berserker",
+      "name": "The Blood-Crazed Berserker",
+      "_id": 613,
+      "faction": "OR",
+      "unique": true,
+      "strength": 15,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "boar_rider_raider",
+      "name": "Boar-Rider Raider",
+      "_id": 614,
+      "faction": "OR",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "spirit_caller_druid",
+      "name": "Spirit Caller Druid",
+      "_id": 615,
+      "faction": "OR",
+      "unique": false,
+      "strength": 4,
+      "row": "range",
+      "ability": null
+    },
+    {
+      "_idstr": "infantry_phalanx",
+      "name": "Infantry Phalanx",
+      "_id": 616,
+      "faction": "OR",
+      "unique": true,
+      "strength": 15,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "the_war_drummer",
+      "name": "The War Drummer",
+      "_id": 617,
+      "faction": "OR",
+      "unique": false,
+      "strength": 3,
+      "row": "siege",
+      "ability": "morale_boost"
+    },
+    {
+      "_idstr": "ironclad_executioner",
+      "name": "Ironclad Executioner",
+      "_id": 618,
+      "faction": "OR",
+      "unique": false,
+      "strength": 6,
+      "row": "close",
+      "ability": null
+    },
+    {
+      "_idstr": "wolf_rider_shock_trooper",
+      "name": "Wolf-Rider Shock Trooper",
+      "_id": 619,
+      "faction": "OR",
+      "unique": false,
+      "strength": 5,
+      "row": "close",
+      "ability": "muster"
+    },
+    {
+      "_idstr": "varkul_the_unbroken",
+      "name": "Varkul the Unbroken",
+      "_id": 620,
+      "faction": "OR",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "kraghath_the_soul_burner",
+      "name": "Kraghath the Soul-Burner",
+      "_id": 621,
+      "faction": "OR",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
+    },
+    {
+      "_idstr": "zoraida_the_iron_witch",
+      "name": "Zoraida the Iron-Witch",
+      "_id": 622,
+      "faction": "OR",
+      "unique": null,
+      "strength": null,
+      "row": "active",
+      "ability": "leader"
     }
   ]
 }

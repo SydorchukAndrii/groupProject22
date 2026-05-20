@@ -16,11 +16,11 @@ public class DeckController : MonoBehaviour
     public string currentDeckPath;
 
     // The deck folders path in the local disk
-    public List<string> DecksPath = new List<string>();// 0:NR | 1:NF | 2:El | 3:UN
+    public List<string> DecksPath = new List<string>();// 0:HU | 1:OR | 2:El | 3:UN
 
     // A list of deck paths for each faction
     public List<string> HUDecks;
-    public List<string> NFDecks;
+    public List<string> ORDecks;
     public List<string> ELDecks;
     public List<string> UNDecks;
 
@@ -35,7 +35,7 @@ public class DeckController : MonoBehaviour
         string deckDir = Path.Combine(Application.persistentDataPath, "Decks");
         DecksPath = new List<string> {
         Path.Combine(deckDir, "HU"),
-        Path.Combine(deckDir, "NF"),
+        Path.Combine(deckDir, "OR"),
         Path.Combine(deckDir, "EL"),
         Path.Combine(deckDir, "UN") };
 
@@ -69,7 +69,7 @@ public class DeckController : MonoBehaviour
     public void PopulateDeckAssets()
     {
         HUDecks.Clear();
-        NFDecks.Clear();
+        ORDecks.Clear();
         ELDecks.Clear();
         UNDecks.Clear();
 
@@ -92,8 +92,8 @@ public class DeckController : MonoBehaviour
                         case 0: // HU
                             HUDecks.Add(filePath);
                             break;
-                        case 1: // NF
-                            NFDecks.Add(filePath);
+                        case 1: // OR
+                            ORDecks.Add(filePath);
                             break;
                         case 2: // EL
                             ELDecks.Add(filePath);
@@ -173,7 +173,7 @@ public class DeckController : MonoBehaviour
                         returned_list.Add(card);
                 }
                 break;
-            case "NF": // Return all Nilfgaard Units
+            case "OR": // Return all Orcs Units
                 foreach (Card card in cards_list)
                 {
                     if (row == "all")
@@ -186,7 +186,7 @@ public class DeckController : MonoBehaviour
                     else
                         isUnique = card.unique;
 
-                    if ((card.faction == "NF") && isRow && card.ability != "leader" && isUnique)
+                    if ((card.faction == "OR") && isRow && card.ability != "leader" && isUnique)
                         returned_list.Add(card);
                 }
                 break;
@@ -310,7 +310,7 @@ public class DeckController : MonoBehaviour
         //
         //Deck deck = new Deck
         //{
-        //    Faction = "NR",
+        //    Faction = "HU",
         //    Name = "My Best Deck",
         //    Cards = { 1, 2, 3, 4 } (card ids)
         //};
@@ -355,14 +355,14 @@ public class DeckController : MonoBehaviour
             case "HU":
                 newPath = Path.Combine(DecksPath[0], fileName);
                 break;
-            case "NF":
+            case "OR":
                 newPath = Path.Combine(DecksPath[1], fileName);
                 break;
             case "EL":
                 newPath = Path.Combine(DecksPath[2], fileName);
                 break;
             case "UN":
-                newPath = Path.Combine(DecksPath[4], fileName);
+                newPath = Path.Combine(DecksPath[3], fileName);
                 break;
             default:
                 newPath = Path.Combine(Application.persistentDataPath, "/Decks/errorDeck.json");
@@ -405,7 +405,7 @@ public class DeckController : MonoBehaviour
             case "HU":
                 newPath = DecksPath[0] + "/" + fileName;
                 break;
-            case "NF":
+            case "OR":
                 newPath = DecksPath[1] + "/" + fileName;
                 break;
             case "EL":
@@ -458,8 +458,8 @@ public class DeckController : MonoBehaviour
             case "HU":
                 filePath = HUDecks[index];
                 break;
-            case "NF":
-                filePath = NFDecks[index];
+            case "OR":
+                filePath = ORDecks[index];
                 break;
             case "EL":
                 filePath = ELDecks[index];

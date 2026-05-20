@@ -23,7 +23,7 @@ public class ApplicationModel : MonoBehaviour
         Debug.Log("Decks directory is: " + deckDir);
 
         string HUDecks = Path.Combine(deckDir, "HU");
-        string NFDecks = Path.Combine(deckDir, "NF");
+        string ORDecks = Path.Combine(deckDir, "OR");
         string ELDecks = Path.Combine(deckDir, "EL");
         string UNDecks = Path.Combine(deckDir, "UN");
 
@@ -32,8 +32,8 @@ public class ApplicationModel : MonoBehaviour
             Directory.CreateDirectory(deckDir);
         if (!Directory.Exists(HUDecks))
             Directory.CreateDirectory(HUDecks);
-        if (!Directory.Exists(NFDecks))
-            Directory.CreateDirectory(NFDecks);
+        if (!Directory.Exists(ORDecks))
+            Directory.CreateDirectory(ORDecks);
         if (!Directory.Exists(ELDecks))
             Directory.CreateDirectory(ELDecks);
         if (!Directory.Exists(UNDecks))

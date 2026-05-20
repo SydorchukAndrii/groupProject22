@@ -255,13 +255,13 @@ public class SceneController : MonoBehaviour
         }
         else if (enemy_total == player_total)
         {
-            // Draw //-------------Nilfgaard: Automatically win the round that ends in a draw--------------//
-            if (PlayerInfo.Faction == "NF" && EnemyInfo.Faction != "NF")
+            // Draw //-------------Orcs: Automatically win the round that ends in a draw--------------//
+            if (PlayerInfo.Faction == "OR" && EnemyInfo.Faction != "OR")
             {
                 EnemyInfo.Lives--;
                 round_winner = "player";
             }
-            else if (EnemyInfo.Faction == "NF" && PlayerInfo.Faction != "NF")
+            else if (EnemyInfo.Faction == "OR" && PlayerInfo.Faction != "OR")
             {
                 PlayerInfo.Lives--;
                 round_winner = "enemy";
@@ -288,7 +288,7 @@ public class SceneController : MonoBehaviour
 
         if (PlayerInfo.Lives == 0 && EnemyInfo.Lives == 0)
         {
-            Debug.Log("Battle Ended in a draw"); // NF already handled above, unreachable if one NF is playing
+            Debug.Log("Battle Ended in a draw"); // OR already handled above, unreachable if one OR is playing
             ConcludeBattle("DRAW");
         }
         else if (PlayerInfo.Lives > 0 && EnemyInfo.Lives == 0)
@@ -412,7 +412,7 @@ public class SceneController : MonoBehaviour
                 }
             }
 
-            //------Monsters: Players with this deck will keep one random unit on the board after each round-------//
+            //------Undead: Players with this deck will keep one random unit on the board after each round-------//
             if (random_unit != -1)
             {
                 info.DiscardList.Remove(random_unit);
@@ -777,7 +777,7 @@ public class SceneController : MonoBehaviour
                     WeatherField.GetComponent<WeatherManager>().isWeatherCard = true;
                 }
                 break;
-            default: // other than Special, "HU", "NF"... meaning a unit card
+            default: // other than Special, "HU", "OR"... meaning a unit card
                 if (card_stats.ability == "spy")
                 {
                     // Spy, highlight opponent object instead !
@@ -2651,15 +2651,14 @@ public class SceneController : MonoBehaviour
         //Debug.Log("Leader ability activated! ID: " + leader_id);
         switch (leader_id)
         {
-            //------------Nilfgaard: Emhyr-------------//
-            case 33:
-                LookHandRandom(3, is_player_turn);
+            //------------Orcs-------------//
+            case 620:
+                PlaceCommanderHorn("close", is_player_turn);
                 break;
-            case 34:
-                PickWeatherCard("siege", is_player_turn);
+            case 621:
+                ScorchAbility("close", is_player_turn);
                 break;
-            // 35 is randomMedic
-            case 36:
+            case 622:
                 PickOppDiscard(is_player_turn);
                 break;
             // 37 is disabling opponent leader

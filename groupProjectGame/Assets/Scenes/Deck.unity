@@ -1031,7 +1031,7 @@ MonoBehaviour:
   currentDeckPath: 
   DecksPath: []
   HUDecks: []
-  NFDecks: []
+  ORDecks: []
   ELDecks: []
   UNDecks: []
   allCards: []
@@ -6473,7 +6473,7 @@ GameObject:
   - component: {fileID: 1411127998}
   - component: {fileID: 1411127997}
   m_Layer: 5
-  m_Name: NF
+  m_Name: OR
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6769,7 +6769,7 @@ MonoBehaviour:
   deckController: {fileID: 193843316}
   deckCollection: {fileID: 310488422}
   HULeaders: 3300000034000000350000003600000037000000
-  NFLeaders: 2100000022000000230000002400000025000000
+  ORLeaders: 6c0200006d0200006e020000
   ELLeaders: 390000003a0000003b0000003c0000003d000000
   UNLeaders: 3b0100003c0100003d0100003e010000
 --- !u!1001 &1462669052
@@ -10917,8 +10917,13 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2488438070613151482, guid: d07ede734cb5ddb4bbc159595ca91008,
         type: 3}
+      propertyPath: m_text
+      value: Leader Name
+      objectReference: {fileID: 0}
+    - target: {fileID: 2488438070613151482, guid: d07ede734cb5ddb4bbc159595ca91008,
+        type: 3}
       propertyPath: m_fontSize
-      value: 17.05
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 2488438070613151482, guid: d07ede734cb5ddb4bbc159595ca91008,
         type: 3}
